@@ -2,14 +2,14 @@
 
 > Personal portfolio of Serhii Lisovyk, a frontend developer focused on Next.js, React, TypeScript, product UI, performance, and maintainable interface architecture.
 
-This site presents Serhii Lisovyk's frontend skills, commercial experience, selected projects, contact links, and multilingual portfolio pages. The canonical public site is `https://portfolio-sigma-two-y3hyu3g61d.vercel.app`.
+This site presents Serhii Lisovyk's frontend skills, commercial experience, selected projects, contact links, and multilingual portfolio pages. The canonical public site is `https://www.serlisovyk.dev`.
 
 ## Primary Pages
 
-- [English portfolio](https://portfolio-sigma-two-y3hyu3g61d.vercel.app/en): Main English version of the portfolio.
-- [Ukrainian portfolio](https://portfolio-sigma-two-y3hyu3g61d.vercel.app/uk): Ukrainian localized version.
-- [Russian portfolio](https://portfolio-sigma-two-y3hyu3g61d.vercel.app/ru): Russian localized version.
-- [Sitemap](https://portfolio-sigma-two-y3hyu3g61d.vercel.app/sitemap.xml): Indexable localized URLs.
+- [English portfolio](https://www.serlisovyk.dev/en): Main English version of the portfolio.
+- [Ukrainian portfolio](https://www.serlisovyk.dev/uk): Ukrainian localized version.
+- [Russian portfolio](https://www.serlisovyk.dev/ru): Russian localized version.
+- [Sitemap](https://www.serlisovyk.dev/sitemap.xml): Indexable localized URLs.
 
 ## Project Highlights
 
