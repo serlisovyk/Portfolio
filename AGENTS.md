@@ -13,11 +13,11 @@ layer is intentionally absent because the site has no real API/domain model yet.
 
 Read these files before making changes:
 
-- [Architecture Rules](rules/architecture.md)
-- [Style Rules](rules/style.md)
-- [Scope Rules](rules/scope.md)
-- [SEO & Accessibility Rules](rules/seo-accessibility.md)
-- [Verification Rules](rules/verification.md)
+- [Architecture Rules](ai/rules/architecture.md)
+- [Style Rules](ai/rules/style.md)
+- [Scope Rules](ai/rules/scope.md)
+- [SEO & Accessibility Rules](ai/rules/seo-accessibility.md)
+- [Verification Rules](ai/rules/verification.md)
 
 ## Working Principles
 
