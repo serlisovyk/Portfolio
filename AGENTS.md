@@ -44,6 +44,8 @@ describes the installed version, your memory may not.
   `ai/rules/docs.md` for docs.
 - `ai/decisions/README.md`: what was decided and why. Read the record before you change
   or restore what it covers.
+- `ai/skills/README.md`: playbooks for work that repeats. `ai/prompts/README.md`: messages
+  that start an agent on one task or on several.
 - `ai/superpowers/` keeps plans and specs. Read only the one of the task at hand.
 
 ## What never bends

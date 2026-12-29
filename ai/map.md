@@ -7,7 +7,8 @@ Where things are. How to write them: `ai/rules/`. Why they are so: `ai/decisions
 | Path                 | What it is                                                  |
 | -------------------- | ----------------------------------------------------------- |
 | `AGENTS.md`          | Instructions for agents; `CLAUDE.md` only imports it        |
-| `ai/`                | Workflow, rules, decisions, task template, plans            |
+| `ai/`                | Workflow, rules, decisions, skills, prompts, plans          |
+| `.claude/skills/`    | Makes the playbooks of `ai/skills/` visible to Claude Code  |
 | `next.config.ts`     | Next.js, wrapped by the next-intl plugin                    |
 | `postcss.config.mjs` | Connects Tailwind                                           |
 | `eslint.config.mjs`  | ESLint with the presets of Next.js                          |

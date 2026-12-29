@@ -46,8 +46,25 @@ src/
   features/   Reusable feature-level UI: socials, language switcher, theme toggle
   shared/     Shared UI, providers, theme, i18n, config, constants
 public/       Photo, project screenshots, company logos, llms.txt
-ai/           How the work on this repository is done: workflow, rules, plans
+ai/           How the work on this repository is done: workflow, rules, skills
 ```
+
+## 🤖 AI Workflow
+
+I plan each task, review every change and decide what ships; Claude Code is the coding
+assistant I work with. The process lives in the repository:
+
+| Part                                      | What it holds                                        |
+| ----------------------------------------- | ---------------------------------------------------- |
+| [`AGENTS.md`](AGENTS.md)                  | The project, its stack and what never bends          |
+| [`ai/workflow.md`](ai/workflow.md)        | How a task goes from the tracker to `main`           |
+| [`ai/rules/`](ai/rules)                   | How the code, the texts and the docs are written     |
+| [`ai/decisions/`](ai/decisions/README.md) | Why things are the way they are                      |
+| [`ai/skills/`](ai/skills/README.md)       | Steps that repeat: a review of the own diff, a merge |
+| [`ai/prompts/`](ai/prompts/README.md)     | Messages that start an agent on a task               |
+
+Every change goes the same way: a task → a plan → the code on its own branch → checks and a
+review → my approval → a merge into `main`.
 
 ## ⚙️ Environment Variables
 
