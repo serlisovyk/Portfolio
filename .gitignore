@@ -16,3 +16,4 @@ build
 next-env.d.ts
 
 .claude/worktrees/
+.claude/settings.local.json
