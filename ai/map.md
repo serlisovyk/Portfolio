@@ -1,0 +1,52 @@
+# Map
+
+Where things are. How to write them: `ai/rules/`.
+
+## Root
+
+| Path                 | What it is                                                  |
+| -------------------- | ----------------------------------------------------------- |
+| `AGENTS.md`          | Instructions for agents; `CLAUDE.md` only imports it        |
+| `ai/`                | Workflow, rules, the task template, plans and specs         |
+| `next.config.ts`     | Next.js, wrapped by the next-intl plugin                    |
+| `postcss.config.mjs` | Connects Tailwind                                           |
+| `eslint.config.mjs`  | ESLint with the presets of Next.js                          |
+| `.prettierrc`        | Formatting                                                  |
+| `.env.sample`        | The required environment variables                          |
+| `public/`            | Photo, logos of companies, pictures of projects, `llms.txt` |
+
+## `src`
+
+| Path                              | What it is                                         |
+| --------------------------------- | -------------------------------------------------- |
+| `proxy.ts`                        | Sends a visitor to a language, by next-intl        |
+| `app/[locale]/layout.tsx`         | Language, font, metadata, JSON-LD, providers       |
+| `app/[locale]/page.tsx`           | The order of the sections                          |
+| `app/[locale]/globals.css`        | Tailwind, color tokens of both themes              |
+| `app/sitemap.ts`, `app/robots.ts` | `/sitemap.xml` and `/robots.txt`                   |
+| `widgets/header`                  | Menu, language and theme switches                  |
+| `widgets/intro`                   | The first screen: name, typed roles, photo         |
+| `widgets/skills`                  | Technologies                                       |
+| `widgets/experience`              | Jobs                                               |
+| `widgets/projects`                | Pet projects; their list is in its constants       |
+| `widgets/about`                   | About the author, with links to profiles           |
+| `widgets/footer`                  | Footer                                             |
+| `features/language-switcher`      | Switch between the three languages                 |
+| `features/theme-toggle`           | Dark and light                                     |
+| `features/socials`                | Links to profiles                                  |
+| `shared/config`                   | Environment variables, checked with Zod            |
+| `shared/constants`                | Contacts, SEO texts and JSON-LD, cookies           |
+| `shared/i18n`                     | Languages, routing, navigation                     |
+| `shared/i18n/messages`            | Translated texts: `en.json`, `uk.json`, `ru.json`  |
+| `shared/providers`                | Providers of the whole app                         |
+| `shared/theme`                    | Theme provider and the class on `html`             |
+| `shared/types`                    | Types used by several modules                      |
+| `shared/ui`                       | Button, tags, section heading, typed text, JSON-LD |
+| `shared/utils`                    | `cn`, cookies                                      |
+
+## Left out on purpose
+
+- `entities`: there is no domain model.
+- API routes and a database: the site only shows, contacts are links.
+- Tests: the author has not asked for them. Checks are formatting, the linter, the build
+  and the browser.

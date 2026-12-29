@@ -1,54 +1,73 @@
 # Agent Instructions
 
-This file defines how AI coding agents should work in this repository.
+The instructions for every AI agent in this repository. Shared knowledge lives in
+`ai/`. Chat with the author in Russian; tasks are in Russian; code, commits and docs are
+in English.
 
-This is a compact Next.js + React + TypeScript portfolio website. Keep the code
-clean, practical, accessible, and proportional to the project size. The site is
-used as a personal portfolio, so visual polish, performance, SEO, and
-localization matter. The source follows a compact Feature-Sliced Design
-structure with `app`, `widgets`, `features`, and `shared` layers. The `entities`
-layer is intentionally absent because the site has no real API/domain model yet.
+## Project
 
-## Rule Files
+The personal portfolio of Serhii Lisovyk: one page in English, Ukrainian and Russian,
+in a dark and a light theme. People open it to decide whether to hire its author, so
+visual polish, speed, SEO and accessibility matter more than features. The code is small
+and stays small: clean, practical, readable by a stranger.
 
-Read these files before making changes:
+## Stack
 
-- [Architecture Rules](ai/rules/architecture.md)
-- [Style Rules](ai/rules/style.md)
-- [Scope Rules](ai/rules/scope.md)
-- [SEO & Accessibility Rules](ai/rules/seo-accessibility.md)
-- [Verification Rules](ai/rules/verification.md)
+| Area         | Choice                                               |
+| ------------ | ---------------------------------------------------- |
+| Framework    | Next.js, App Router, every page static               |
+| UI           | React with the React Compiler                        |
+| Language     | TypeScript, strict                                   |
+| Styles       | Tailwind CSS; CSS modules only for local animations  |
+| Languages    | next-intl: `en` (default), `uk`, `ru`                |
+| Theme        | next-themes: dark (default) and light                |
+| Animation    | GSAP                                                 |
+| Icons        | React Icons                                          |
+| Environment  | Checked with Zod                                     |
+| Code quality | ESLint, Prettier with the Tailwind plugin            |
+| Packages     | npm with `package-lock.json`, never `yarn` or `pnpm` |
+| Hosting      | Vercel                                               |
 
-## Working Principles
+Versions are in `package.json`. A library that is not in the table needs the author's
+yes. Before writing code for Next.js read its page in `node_modules/next/dist/docs/`: it
+describes the installed version, your memory may not.
 
-- Prefer small, focused changes.
-- Follow the existing project structure.
-- Do not add new abstractions unless they remove real duplication or clarify a
-  boundary.
-- Do not rewrite working code just to make it look different.
-- Keep UI changes responsive, accessible, and consistent with the current visual
-  language.
-- If a request conflicts with these rules, follow the user's explicit request
-  and mention the tradeoff.
+## Read first
 
-## Project Defaults
+- `ai/map.md`: where things are and what is left out on purpose.
+- `ai/workflow.md`: the steps of a task.
+- `ai/rules/scope.md`: what is not added without a request.
+- `ai/rules/git.md` and `ai/rules/definition-of-done.md`: branches and commits; the gate
+  before handing over.
+- The rules of what you touch: `ai/rules/architecture.md` and `ai/rules/style.md` for any
+  code, `ai/rules/seo-accessibility.md` for anything a visitor or a crawler reads,
+  `ai/rules/docs.md` for docs.
+- `ai/superpowers/` keeps plans and specs. Read only the one of the task at hand.
 
-- Package manager: `npm`
-- Runtime: Node.js
-- Framework: Next.js App Router
-- Architecture: Feature-Sliced Design
-- Language: TypeScript
-- UI: React
-- Styling: Tailwind CSS
-- Localization: next-intl
-- Theme: next-themes
-- Animation: GSAP
-- Validation: Zod
-- Formatting: Prettier
+## What never bends
 
-## Before Finishing
+- No task work on `main`: one task is one branch.
+- A plan before code, for anything beyond a small change in one file.
+- The author approves every merge explicitly. `main` is never force-pushed.
+- A push of `main` puts the site online. It needs the author's yes, like anything else
+  that is published.
+- Facts about the author (experience, jobs, numbers, contacts) come from the author. Do
+  not invent or round them.
+- A visible text changes in all three languages at once.
+- A check is reported as passed only when its command ran and passed.
 
-Run the relevant checks:
+An explicit request of the author wins over a rule here. Name the tradeoff and go on.
+
+## Tracker
+
+Linear, team `MY`, project **Portfolio**. A task is `MY-<n>`, a milestone is a stage of
+work. This is the only place that describes the tracker.
+
+- A new task goes straight to `Todo` and follows `ai/task-template.md`.
+- `In Progress`: the work has started. `In Review`: it is handed to the author. `Done`:
+  it is approved and merged.
+
+## Checks
 
 ```bash
 npm run format:check
@@ -56,10 +75,7 @@ npm run lint
 npm run build
 ```
 
-If formatting was intentionally changed, run:
-
-```bash
-npm run format
-```
-
-If a check cannot be run, report that clearly.
+- `npm run format` fixes the formatting.
+- The build needs `NEXT_PUBLIC_SITE_URL`, see `README.md`.
+- On Windows git checks files out with CRLF and `format:check` reports them all. Until
+  MY-1034 fixes that, run `npx prettier . --check --end-of-line auto` there.

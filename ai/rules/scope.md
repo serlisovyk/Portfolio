@@ -1,41 +1,20 @@
-# Scope Rules
+# Scope
 
-This is a small personal portfolio. Keep the implementation polished and
-maintainable without turning it into a large product template.
+A small personal site. It should be polished, not large.
 
-The project uses a compact Feature-Sliced Design structure. Keep the current
-`app`, `widgets`, `features`, and `shared` layers. Do not add `entities` until
-there is a real domain/API model that needs it.
+## Not without an explicit request
 
-## Do Not Add Without Explicit Request
-
-- CMS integrations
-- Authentication
-- Databases
-- Analytics dashboards
-- Complex state managers
-- API routes
-- Server actions for contact forms
-- Automated email sending
-- Large animation frameworks beyond the current GSAP usage
-- Component libraries that replace the current visual system
+- CMS, database, authentication, API routes, server actions, sending email
+- Analytics dashboards, state managers
+- Component libraries in place of the own components
+- Animation libraries beyond GSAP
 - Test frameworks
 
-## Prefer
+## Weighing a change
 
-- Small incremental refactors
-- Clear Feature-Sliced Design layer boundaries
-- Static rendering where possible
-- Reusable shared UI for repeated controls
-- Local constants for stable content
-- Accessible semantic markup
-- Image optimization with `next/image`
-- Practical SEO improvements tied to real routes and metadata
-
-## Tradeoffs
-
-- If a feature is unused, do not implement it "just in case".
-- If an abstraction hides more than it clarifies, do not add it.
-- If a change hurts performance, accessibility, or SEO for visual decoration,
-  reconsider the design.
-- If a visual change cannot be checked in the browser, report that clearly.
+- Nothing "just in case": what is not used is not built.
+- An abstraction that hides more than it clarifies is not added.
+- A new part looks like the rest of the page: its colors, spacing and motion.
+- A small step over a rewrite. Working code is not rewritten to look different.
+- Decoration that costs speed, accessibility or SEO is reconsidered. Name the cost in the
+  report.

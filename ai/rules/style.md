@@ -1,49 +1,35 @@
-# Style Rules
+# Style
 
-## General
+## Code
 
-- Use TypeScript strict mode patterns.
-- Prefer readable code over clever code.
-- Keep files focused on one responsibility.
-- Avoid unnecessary comments. Add comments only when they explain non-obvious
-  reasoning.
-- Follow the existing Feature-Sliced Design structure before introducing a new
-  layer or folder.
+- Readable over clever. One file, one responsibility.
+- A comment only for a reason the code can not show.
+- `import type` for imports that are only types.
+- The `index` of a module names its exports. `export *` is fine in the inner `index`
+  files that collect constants or types.
+- String constants are `as const` objects or arrays, not enums.
 
-## Imports
+## Names
 
-- Respect FSD import direction: `app -> widgets -> features -> shared`.
-- Prefer public module APIs outside a module, for example `@/shared/i18n`.
-- Avoid deep imports when a module already exposes the needed public API.
-- Use `import type` for type-only imports.
-- Keep public root exports intentional.
-- Internal barrels can use `export *` when they expose several closely related
-  files inside the same module.
+- `.constants.ts`, `.types.ts`, `.util.ts`, `.hook.ts`, `.module.css`. A component has no
+  suffix: `projects-card.tsx`.
+- Files and folders are in kebab-case, lists and single values in
+  `UPPER_CASE`.
 
-## Naming
+## Styles
 
-- Use `.constants.ts` for constants.
-- Use `.types.ts` for types.
-- Use `.util.ts` for utilities.
-- Use `.hook.ts` for hooks.
-- Do not add `.component.tsx` suffixes unless the local folder already uses that
-  convention.
-- Prefer `as const` objects and arrays for string constants that do not need enum
-  behavior.
+- Tailwind utilities for layout and states. A CSS module only for what is clearer outside
+  of them, such as keyframes.
+- Colors come from the tokens of `globals.css` (`bg-surface`, `text-foreground`), so both
+  themes work. No hex values in components.
+- `cn` joins conditional classes and resolves conflicts.
+- A transition names its element and property. No global transitions: they flash when the
+  theme or the language changes.
 
-## Styling
+## Texts
 
-- Use Tailwind CSS utilities for normal layout and visual states.
-- Use CSS modules only for local animation selectors or styles that are clearer
-  outside utility classes.
-- Use `cn` for conditional classes and Tailwind conflict merging.
-- Keep transitions scoped. Do not add broad global transitions that can cause
-  theme or route-change flashes.
+- Texts live in `src/shared/i18n/messages`, with the same keys in every file. Only what is
+  the same in every language stays in constants: names of projects and technologies, the
+  typed roles, the facts of a job.
 
-## Formatting
-
-- Use Prettier.
-- Use single quotes.
-- Do not use semicolons.
-- Keep `printWidth` at `85`.
-- Use `npm run format` to apply formatting.
+Formatting belongs to Prettier (`.prettierrc`).
