@@ -47,6 +47,6 @@ Only a task branch is rewritten, never `main`.
 
 ## `main`
 
-- Merges are local: rebase, then fast-forward. History stays linear; no pull
-  requests.
+- Merges are local: rebase, then fast-forward (`ai/skills/merge.md`). History stays
+  linear; no pull requests.
 - `main` is never force-pushed. A push deploys the site, so it waits for the author's yes.

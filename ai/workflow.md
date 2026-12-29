@@ -52,10 +52,10 @@ What the change made wrong, and nothing else (`ai/rules/docs.md`).
 
 ## 7. Review your own work
 
-Read `git diff main...HEAD` from the first line to the last, as if someone else wrote it.
-A change larger than a few files is also read by a fresh agent that gets the task, the plan
-and the diff, not your conclusions. Fix a finding in the commit it belongs to, or name it
-in the report with the reason why it stays.
+- Walk `ai/skills/self-review.md` over the whole diff.
+- A change larger than a few files is also read by a fresh agent that gets the task, the plan
+  and the diff, not your conclusions.
+- Judge each finding: fix it in the commit it belongs to, or say in the report why it stays.
 
 ## 8. Check
 
@@ -83,10 +83,22 @@ opening the diff:
 
 ## 11. Merge
 
-1. Rebase the branch on `main` and run the checks again if that brought new commits.
-2. `git switch main`, then `git merge --ff-only my-<n>-<slug>`.
-3. Push only if the author agreed to it: a push deploys the site. Then open the site and
-   look at what changed.
-4. Delete the branch with `git branch -d` and its worktree, if it had one.
-5. Move the task to `Done` with a comment: the commits, what was decided, what was not
-   checked.
+`ai/skills/merge.md`. Then the task is `Done`.
+
+## Several tasks at once
+
+One session leads (`ai/prompts/orchestrator.md`), each task has its own agent
+(`ai/prompts/task.md`).
+
+- **Can run together:** at most five tasks, none blocking another, each in its own section or
+  area.
+- **Run alone:** new versions of packages, a change of `globals.css`, of the linter, the
+  formatter or CI, and any mass move or rename.
+- **One worktree per task.** Nobody works in another task's worktree. Nobody runs
+  `git stash`: all worktrees share one stash. Work is set aside in a commit.
+- **Shared files.** The message files, `seo.constants.ts`, `llms.txt`, `ai/map.md` and
+  `package-lock.json` are touched by many tasks. Change only your own lines and never reorder
+  the rest. The branch merged later resolves the conflict.
+- **Servers.** When port 3000 is taken, use another one; never stop a process you did not
+  start. Stop your own servers when done.
+- **Reviews and merges go one by one.**
