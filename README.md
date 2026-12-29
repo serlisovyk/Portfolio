@@ -45,7 +45,8 @@ src/
   widgets/    Page sections composed into the portfolio page
   features/   Reusable feature-level UI: socials, language switcher, theme toggle
   shared/     Shared UI, providers, theme, i18n, config, constants
-public/       Static images, favicon, project screenshots, company logos, llms.txt
+public/       Photo, project screenshots, company logos, llms.txt
+ai/           How the work on this repository is done: workflow, rules, plans
 ```
 
 ## ⚙️ Environment Variables
