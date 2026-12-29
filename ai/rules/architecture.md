@@ -10,7 +10,8 @@ A compact Feature-Sliced Design. Where each thing lies: `ai/map.md`.
 - `shared`: everything without knowledge of the page: UI primitives, languages, theme,
   settings, constants, types, helpers.
 
-There is no `entities` layer. It comes only with a real domain or API model.
+There is no `entities` layer:
+[why](../decisions/2025-11-08-fsd-without-entities.md).
 
 ## Boundaries
 

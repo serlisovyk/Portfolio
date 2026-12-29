@@ -42,6 +42,8 @@ describes the installed version, your memory may not.
 - The rules of what you touch: `ai/rules/architecture.md` and `ai/rules/style.md` for any
   code, `ai/rules/seo-accessibility.md` for anything a visitor or a crawler reads,
   `ai/rules/docs.md` for docs.
+- `ai/decisions/README.md`: what was decided and why. Read the record before you change
+  or restore what it covers.
 - `ai/superpowers/` keeps plans and specs. Read only the one of the task at hand.
 
 ## What never bends

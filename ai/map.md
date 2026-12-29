@@ -1,13 +1,13 @@
 # Map
 
-Where things are. How to write them: `ai/rules/`.
+Where things are. How to write them: `ai/rules/`. Why they are so: `ai/decisions/`.
 
 ## Root
 
 | Path                 | What it is                                                  |
 | -------------------- | ----------------------------------------------------------- |
 | `AGENTS.md`          | Instructions for agents; `CLAUDE.md` only imports it        |
-| `ai/`                | Workflow, rules, the task template, plans and specs         |
+| `ai/`                | Workflow, rules, decisions, task template, plans            |
 | `next.config.ts`     | Next.js, wrapped by the next-intl plugin                    |
 | `postcss.config.mjs` | Connects Tailwind                                           |
 | `eslint.config.mjs`  | ESLint with the presets of Next.js                          |
@@ -46,7 +46,6 @@ Where things are. How to write them: `ai/rules/`.
 
 ## Left out on purpose
 
-- `entities`: there is no domain model.
+- `entities`: [why](decisions/2025-11-08-fsd-without-entities.md).
+- Tests: [why](decisions/2026-08-01-no-automated-tests.md).
 - API routes and a database: the site only shows, contacts are links.
-- Tests: the author has not asked for them. Checks are formatting, the linter, the build
-  and the browser.

@@ -7,9 +7,9 @@ handing over: `ai/rules/definition-of-done.md`.
 
 - Read all of it: «Порядок», «Решения автора», the checklists, the relations. A task whose
   blocker is not `Done` is not started.
-- When it is unclear, contradicts a rule or is larger than one branch, ask before writing
-  anything: all questions in one message, each with options and your recommendation. Do
-  not ask what the repository already answers.
+- When it is unclear, contradicts a rule or a decision, or is larger than one branch, ask
+  before writing anything: all questions in one message, each with options and your
+  recommendation. Do not ask what the repository already answers.
 
 ## 2. Branch
 
@@ -18,8 +18,9 @@ starts from it and is named `my-<n>-<slug>`. Then move the task to `In Progress`
 
 ## 3. Get oriented
 
-Read `ai/map.md` and the rules of what you touch. Look for an existing component, helper
-or constant before planning a new one. Stop when you know where the change goes.
+Read `ai/map.md`, the rules of what you touch and the decisions about it. Look for an
+existing component, helper or constant before planning a new one. Stop when you know where
+the change goes.
 
 ## 4. Plan
 
