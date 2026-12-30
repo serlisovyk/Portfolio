@@ -5,8 +5,6 @@ import { useTheme } from 'next-themes'
 import { FiSun as Sun, FiMoon as Moon } from 'react-icons/fi'
 import { THEME_DARK, THEME_LIGHT } from '@/shared/theme'
 import { Button } from '@/shared/ui'
-import { cn } from '@/shared/utils'
-import styles from './theme-toggle.module.css'
 
 export default function ThemeToggle() {
   const t = useTranslations('common')
@@ -32,8 +30,16 @@ export default function ThemeToggle() {
       data-next-theme={nextTheme}
       title={`${t('toggle-theme')}: ${currentTheme}`}
     >
-      <Sun size={24} aria-hidden className={cn(styles.icon, styles.sun)} />
-      <Moon size={24} aria-hidden className={cn(styles.icon, styles.moon)} />
+      <Sun
+        size={22}
+        aria-hidden
+        className="absolute transition-[opacity,rotate,scale] duration-300 dark:scale-85 dark:rotate-20 dark:opacity-0"
+      />
+      <Moon
+        size={22}
+        aria-hidden
+        className="absolute scale-85 -rotate-20 opacity-0 transition-[opacity,rotate,scale] duration-300 dark:scale-100 dark:rotate-0 dark:opacity-100"
+      />
     </Button>
   )
 }
