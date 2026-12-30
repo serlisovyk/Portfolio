@@ -3,7 +3,10 @@ import type { ProjectPictureProps } from '../../types'
 
 export default function ProjectPicture({ src, alt }: ProjectPictureProps) {
   return (
-    <div className="bg-surface-strong relative aspect-8/5 overflow-hidden">
+    <div
+      data-picture
+      className="bg-surface-strong relative aspect-8/5 overflow-hidden"
+    >
       <Image
         src={src}
         alt={alt}

@@ -5,6 +5,7 @@ import { cn } from '@/shared/utils'
 import { useProjectsSwitcher } from '../../hooks'
 import type { ProjectsSwitcherProps } from '../../types'
 import ProjectTabs from '../project-tabs'
+import styles from './projects-switcher.module.css'
 
 export default function ProjectsSwitcher({
   tabsLabel,
@@ -25,7 +26,7 @@ export default function ProjectsSwitcher({
   const isDetailed = view === 'detailed'
 
   return (
-    <>
+    <div className={styles.switcher}>
       <div
         ref={barRef}
         className="border-outline mb-8 flex flex-col-reverse border-b md:flex-row md:items-end md:justify-between md:gap-8 lg:mb-11"
@@ -56,6 +57,7 @@ export default function ProjectsSwitcher({
           role="tabpanel"
           aria-labelledby={`project-tab-${id}`}
           hidden={!isDetailed || id !== activeId}
+          data-chosen={id === activeId}
         >
           {details}
         </div>
@@ -67,9 +69,11 @@ export default function ProjectsSwitcher({
         className="grid gap-6 lg:grid-cols-3 lg:gap-8"
       >
         {projects.map(({ id, card }) => (
-          <div key={id}>{card}</div>
+          <div key={id} data-chosen={id === activeId}>
+            {card}
+          </div>
         ))}
       </div>
-    </>
+    </div>
   )
 }

@@ -1,0 +1,10 @@
+.switcher [data-chosen='true'] [data-picture] {
+  view-transition-name: project-picture;
+}
+
+:global(html):has(.switcher)::view-transition-group(project-picture) {
+  overflow: clip;
+  border-radius: var(--radius-3xl);
+  animation-duration: 0.55s;
+  animation-timing-function: var(--ease-soft);
+}

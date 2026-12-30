@@ -1,7 +1,7 @@
 import { useRef, useState, type KeyboardEvent, type MouseEvent } from 'react'
 import { flushSync } from 'react-dom'
-import type { ProjectId, ProjectViewMode, SwitcherProject } from '../types'
-import { getNextTabIndex } from '../utils'
+import type { ProjectViewMode, SwitcherProject } from '../types'
+import { getNextTabIndex, withViewTransition } from '../utils'
 
 export function useProjectsSwitcher(projects: SwitcherProject[]) {
   const [activeId, setActiveId] = useState(projects[0].id)
@@ -9,23 +9,26 @@ export function useProjectsSwitcher(projects: SwitcherProject[]) {
   const barRef = useRef<HTMLDivElement>(null)
 
   function changeView(next: ProjectViewMode) {
-    setView(next)
+    withViewTransition(() => flushSync(() => setView(next)))
   }
 
   function openFromCard(event: MouseEvent<HTMLDivElement>) {
-    const button = (event.target as Element).closest<HTMLElement>('[data-details]')
+    if (!(event.target instanceof Element)) return
 
-    if (!button) return
+    const button = event.target.closest<HTMLElement>('[data-details]')
+    const project = projects.find(({ id }) => id === button?.dataset.details)
 
-    const id = button.dataset.details as ProjectId
+    if (!project) return
 
-    flushSync(() => {
-      setActiveId(id)
-      setView('detailed')
+    flushSync(() => setActiveId(project.id))
+
+    withViewTransition(() => {
+      flushSync(() => setView('detailed'))
+      barRef.current?.scrollIntoView({ behavior: 'instant' })
+      document
+        .getElementById(`project-tab-${project.id}`)
+        ?.focus({ preventScroll: true })
     })
-
-    barRef.current?.scrollIntoView({ behavior: 'instant' })
-    document.getElementById(`project-tab-${id}`)?.focus({ preventScroll: true })
   }
 
   function moveByKey(event: KeyboardEvent<HTMLDivElement>) {
