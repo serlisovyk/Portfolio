@@ -13,7 +13,7 @@ configuration, and SEO helpers.
 - Localized portfolio pages for English, Ukrainian, and Russian
 - Static localized routes with `next-intl`
 - Dark and light theme support with `next-themes`
-- Intro, about, skills, experience, projects, header, and footer sections
+- Intro, about, skills, experience, projects, contacts, header, and footer sections
 - Responsive layout for desktop, tablet, and mobile screens
 - Optimized local images with `next/image`
 - SEO metadata, Open Graph, Twitter cards, sitemap, robots.txt, and JSON-LD

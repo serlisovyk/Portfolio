@@ -35,7 +35,8 @@ Where things are. How to write them: `ai/rules/`. Why they are so: `ai/decisions
 | `widgets/experience`              | Jobs                                               |
 | `widgets/projects`                | Pet projects; their list is in its constants       |
 | `widgets/about`                   | About the author, with links to profiles           |
-| `widgets/footer`                  | Name, year, link to the code                       |
+| `widgets/contacts`                | The invitation to write: Telegram and email        |
+| `widgets/footer`                  | Name, city, year, links, the way back to the top   |
 | `features/language-switcher`      | Switch between the three languages                 |
 | `features/theme-toggle`           | Dark and light                                     |
 | `features/socials`                | Links to profiles                                  |
