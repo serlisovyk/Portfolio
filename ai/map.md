@@ -24,6 +24,7 @@ Where things are. How to write them: `ai/rules/`. Why they are so: `ai/decisions
 | `app/[locale]/layout.tsx`         | Language, font, metadata, JSON-LD, providers       |
 | `app/[locale]/page.tsx`           | The order of the sections                          |
 | `app/[locale]/globals.css`        | Tailwind, color tokens of both themes              |
+| `app/icon.svg` and others         | Icon of the tab and of the home screen             |
 | `app/sitemap.ts`, `app/robots.ts` | `/sitemap.xml` and `/robots.txt`                   |
 | `widgets/header`                  | Menu, language and theme switches                  |
 | `widgets/intro`                   | The first screen: name, typed roles, photo         |
