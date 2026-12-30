@@ -14,7 +14,6 @@ const SECURITY_HEADERS = [
 const nextConfig: NextConfig = {
   reactCompiler: true,
   poweredByHeader: false,
-  // Both options write their own text into AGENTS.md.
   agentRules: false,
   experimental: {
     agentUpgrade: false,
