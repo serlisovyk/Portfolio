@@ -4,7 +4,6 @@ export const PROJECTS: Project[] = [
   {
     id: 'swoosh',
     name: 'Swoosh',
-    image: '/pet-projects/swoosh.webp',
     sections: ['features', 'architecture', 'quality', 'next'],
     tags: [
       'Next.js',
@@ -21,7 +20,6 @@ export const PROJECTS: Project[] = [
   {
     id: 'yourbank',
     name: 'YourBank',
-    image: '/pet-projects/yourbank.webp',
     sections: ['why', 'architecture'],
     tags: ['HTML', 'CSS', 'JavaScript', 'Vite', 'Handlebars', 'Claude Code'],
     demo: 'https://yourbank.serlisovyk.dev/',
@@ -30,7 +28,6 @@ export const PROJECTS: Project[] = [
   {
     id: 'game-2048',
     name: '2048',
-    image: '/pet-projects/2048.webp',
     sections: ['why', 'architecture'],
     tags: ['JavaScript', 'HTML', 'CSS', 'Webpack', 'Claude Code'],
     demo: 'https://2048.serlisovyk.dev/',

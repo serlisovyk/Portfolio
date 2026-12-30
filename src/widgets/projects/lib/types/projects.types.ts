@@ -12,7 +12,6 @@ export type ProjectViewMode = (typeof PROJECT_VIEWS)[number]['value']
 export interface Project {
   id: ProjectId
   name: string
-  image: string
   sections: ProjectSectionName[]
   tags: string[]
   demo: string
@@ -28,9 +27,32 @@ export interface ProjectActionsProps {
   repository: Project['repository']
 }
 
-export interface ProjectPictureProps {
-  src: Project['image']
+export interface Slide {
+  src: string
   alt: string
+  caption: string
+}
+
+export interface ProjectPictureProps {
+  src: string
+  alt: string
+  sizes: string
+}
+
+export interface SlidesProps {
+  slides: Slide[]
+}
+
+export interface GalleryThumbnailProps {
+  slide: Slide
+  isSelected: boolean
+  onClick: () => void
+}
+
+export interface ArrowButtonProps {
+  direction: 'previous' | 'next'
+  className?: string
+  onClick: () => void
 }
 
 export interface ProjectSectionProps {

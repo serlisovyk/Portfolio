@@ -1,12 +1,13 @@
 import { getTranslations } from 'next-intl/server'
 import { Accordion, HeadingTag, Tags } from '@/shared/ui'
 import ProjectActions from '../project-actions'
-import ProjectPicture from '../project-picture'
+import ProjectGallery from '../project-gallery'
 import ProjectSection from '../project-section'
 import type { ProjectProps } from '../../types'
+import { getPictures } from '../../utils'
 
 export default async function ProjectDetails({ project }: ProjectProps) {
-  const { id, name, image, sections, tags, demo, repository } = project
+  const { id, name, sections, tags, demo, repository } = project
 
   const t = await getTranslations('projects')
 
@@ -15,10 +16,14 @@ export default async function ProjectDetails({ project }: ProjectProps) {
     content: <ProjectSection id={id} section={section} />,
   }))
 
+  const captions: string[] = t.raw(`${id}.pictures`)
+
+  const slides = getPictures(project, captions)
+
   return (
     <div className="grid items-start gap-8 lg:grid-cols-5 lg:gap-16">
-      <div className="border-outline overflow-hidden rounded-3xl border lg:col-span-3">
-        <ProjectPicture src={image} alt={t(`${id}.imageAlt`)} />
+      <div className="min-w-0 lg:col-span-3">
+        <ProjectGallery slides={slides} />
       </div>
 
       <div className="lg:col-span-2">

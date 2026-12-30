@@ -130,10 +130,18 @@
       "quality": "Quality",
       "next": "What is next"
     },
+    "previous": "Previous picture",
+    "next": "Next picture",
+    "counter": "{caption}, {current} of {total}",
     "swoosh": {
       "kind": "Online sneaker shop",
       "description": "A complete shop: a catalog, a cart, payments, emails and a Telegram bot that reports new orders.",
-      "imageAlt": "Home page of the Swoosh shop with a choice of sneaker color",
+      "pictures": [
+        "Home page: choosing a color",
+        "Catalog and filters",
+        "Product page",
+        "New arrivals"
+      ],
       "features": [
         "Search, sorting and filters by size, price, color and material",
         "A cart and favorites without an account",
@@ -151,14 +159,19 @@
     "yourbank": {
       "kind": "Multi-page bank website",
       "description": "Built without frameworks: four pages, a dark design and careful animations.",
-      "imageAlt": "Home page of the YourBank website",
+      "pictures": ["Home page", "Who the bank is for", "About the bank", "Careers"],
       "why": "To show that the basics do not rest on React: HTML, CSS and plain JavaScript.",
       "architecture": "Vite builds the pages, repeated blocks live in Handlebars templates."
     },
     "game-2048": {
       "kind": "Browser game",
       "description": "The classic puzzle in plain JavaScript, with themes and a saved best score.",
-      "imageAlt": "The 2048 game in the dark theme",
+      "pictures": [
+        "Dark theme",
+        "Light theme",
+        "Settings and statistics",
+        "5×5 board"
+      ],
       "why": "To practice logic and animations without libraries.",
       "architecture": "Modular CSS and JavaScript, built with Webpack. Works on a phone and a computer."
     }

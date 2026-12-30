@@ -1,13 +1,17 @@
 import { getTranslations } from 'next-intl/server'
 import { FiArrowUpRight } from 'react-icons/fi'
 import { ExternalLink, HeadingTag, Tags } from '@/shared/ui'
-import ProjectPicture from '../project-picture'
+import CardGallery from '../card-gallery'
 import type { ProjectProps } from '../../types'
+import { getPictures } from '../../utils'
 
 export default async function ProjectCard({ project }: ProjectProps) {
-  const { id, name, image, tags, demo } = project
+  const { id, name, tags, demo } = project
 
   const t = await getTranslations('projects')
+
+  const captions: string[] = t.raw(`${id}.pictures`)
+  const slides = getPictures(project, captions)
 
   const titleId = `project-card-${id}`
   const linkId = `${titleId}-site`
@@ -15,7 +19,7 @@ export default async function ProjectCard({ project }: ProjectProps) {
 
   return (
     <article className="border-outline bg-surface hover:border-outline-strong relative flex h-full flex-col overflow-hidden rounded-3xl border transition-[border-color,box-shadow] duration-500 hover:shadow-lg">
-      <ProjectPicture src={image} alt={t(`${id}.imageAlt`)} />
+      <CardGallery slides={slides} />
 
       <div className="flex flex-1 flex-col p-6">
         <HeadingTag as="h3" className="mb-2 text-2xl lg:text-3xl">

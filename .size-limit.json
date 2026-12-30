@@ -23,7 +23,7 @@
     "path": "public/**/*.{avif,gif,jpg,png,svg,webp}",
     "gzip": false,
     "brotli": false,
-    "limit": "215 kB"
+    "limit": "550 kB"
   },
   {
     "name": "CV",
