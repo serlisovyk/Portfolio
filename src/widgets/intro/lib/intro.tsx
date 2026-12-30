@@ -1,58 +1,50 @@
-import Image from 'next/image'
-import { useTranslations } from 'next-intl'
-import { HiOutlineMapPin } from 'react-icons/hi2'
+import { getTranslations } from 'next-intl/server'
+import { HiArrowDownTray, HiOutlineMapPin } from 'react-icons/hi2'
 import Socials from '@/features/socials'
 import { ButtonLink, HeadingTag } from '@/shared/ui'
-import TextType from '@/shared/ui/text-type'
 import { RESUME_LINK } from '@/shared/constants'
-import { INTRO_TYPING_TEXTS } from './constants'
+import KyivClock from './components/kyiv-clock'
+import Portrait from './components/portrait'
+import { INTRO_ROLE } from './constants'
 
-export default function Intro() {
-  const t = useTranslations('common')
+export default async function Intro() {
+  const t = await getTranslations('intro')
 
   return (
-    <section className="text-foreground px-4 pt-10 pb-30 md:pt-30 md:pb-45 lg:pb-60">
-      <div className="flex flex-col items-center justify-center gap-16 lg:flex-row xl:gap-30">
-        <div className="text-foreground max-w-xl">
-          <div className="mb-5 text-2xl leading-snug sm:mb-6 sm:text-5xl">
-            <HeadingTag as="h1">{t('greeting')}</HeadingTag>
-            <TextType
-              text={INTRO_TYPING_TEXTS}
-              typingSpeed={75}
-              pauseDuration={1500}
-              showCursor={true}
-              as="span"
-              cursorCharacter="|"
-              className="text-accent"
-            />
+    <section className="page-container lg:min-h-below-header low:py-6 grid grid-cols-1 content-center items-center gap-7 py-9 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.08fr)_auto] lg:gap-x-6 xl:gap-x-10 2xl:gap-x-14">
+      <div>
+        <p className="text-foreground-soft text-subtitle mb-3 lg:mb-4">
+          {t('greeting')}
+        </p>
+        <HeadingTag as="h1" className="text-hero low:text-hero-low">
+          {INTRO_ROLE}
+        </HeadingTag>
+        <p className="text-foreground-soft text-lead low:mt-4 low:mb-6 mt-7 mb-9 max-w-lg">
+          {t('lead')}
+        </p>
+        <div className="flex flex-wrap items-center gap-x-7 gap-y-5">
+          <div className="flex flex-wrap gap-3">
+            <ButtonLink href={RESUME_LINK}>
+              <HiArrowDownTray size={20} aria-hidden />
+              {t('resume')}
+            </ButtonLink>
+            <ButtonLink variant="outline" href="#experience">
+              {t('experience')}
+            </ButtonLink>
           </div>
-          <p className="text-muted mb-5 text-lg sm:mb-8 sm:text-xl">
-            {t('intro-topic')}
+          <p className="text-subtitle flex items-center gap-2.5 whitespace-nowrap">
+            <HiOutlineMapPin size={26} className="text-accent" aria-hidden />
+            <span>
+              {t('location')}
+              <KyivClock />
+            </span>
           </p>
-          <div className="mb-5 flex flex-col justify-between gap-5 sm:mb-8 md:flex-row">
-            <Socials />
-            <div className="flex items-center gap-2">
-              <HiOutlineMapPin size={28} className="text-accent" />
-              <span className="text-muted text-lg sm:text-xl">{t('address')}</span>
-            </div>
-          </div>
-          <div className="flex flex-col gap-4 sm:flex-row">
-            <ButtonLink href={RESUME_LINK}>{t('my-resume')}</ButtonLink>
-          </div>
-        </div>
-        <div>
-          <Image
-            src="/profile.jpg"
-            alt={t('profile-photo')}
-            width={500}
-            height={500}
-            sizes="(max-width: 640px) calc(100vw - 2rem), 500px"
-            className="h-auto w-full max-w-[500px] rounded-full"
-            loading="eager"
-            fetchPriority="high"
-          />
         </div>
       </div>
+
+      <Socials className="gap-3 lg:order-last lg:flex-col" />
+
+      <Portrait />
     </section>
   )
 }

@@ -5,10 +5,6 @@
     "experience": "Experience",
     "language-switcher": "Language switcher",
     "toggle-theme": "Theme toggle",
-    "greeting": "Hello I’m Serhii Lisovyk,",
-    "intro-topic": "Fullstack developer, working commercially since 2024. I enjoy frontend with React and Next.js the most. In my own projects I also write the server and set up the deployment.",
-    "address": "Dnipro / Ukraine",
-    "profile-photo": "My profile photo",
     "my": "My",
     "skills": "Skills",
     "show-more": "Show more",
@@ -35,5 +31,13 @@
     "stack": "Stack",
     "about": "About",
     "contact": "Contact me"
+  },
+  "intro": {
+    "greeting": "Hi, I’m Serhii Lisovyk",
+    "lead": "I enjoy frontend with React and Next.js the most. In my own projects I also write the server and set up the deployment.",
+    "resume": "Resume",
+    "experience": "Experience",
+    "location": "Dnipro",
+    "photo-alt": "Serhii Lisovyk"
   }
 }

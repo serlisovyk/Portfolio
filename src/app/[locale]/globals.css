@@ -62,6 +62,13 @@ html.dark {
   --spacing-header: 4.375rem;
   --spacing-below-header: calc(100svh - var(--spacing-header));
   --spacing-heading: clamp(2.25rem, 4vw, 4rem);
+  --spacing-portrait: min(
+    100%,
+    43.75rem,
+    max(27.5rem, var(--spacing-below-header) - 8rem)
+  );
+  --spacing-clock: 6.5ch;
+  --text-hero-low: clamp(2.875rem, 5vw, 5rem);
 
   --leading-heading: 1.03;
   --tracking-heading: -0.035em;
@@ -73,6 +80,14 @@ html.dark {
   @keyframes blink {
     50% {
       opacity: 0;
+    }
+  }
+
+  --animate-draw: draw 1.7s cubic-bezier(0.5, 0, 0.15, 1) 0.2s both;
+
+  @keyframes draw {
+    from {
+      stroke-dashoffset: 1.02;
     }
   }
 }
