@@ -124,8 +124,14 @@
     "title": "Pet projects",
     "description": "This is where I look for something new outside of work: I try the backend, databases, payments, deployment and tests. Each project teaches me what everyday tasks do not.",
     "tabs": "Projects",
+    "view": "View",
+    "views": {
+      "detailed": "Details",
+      "cards": "Cards"
+    },
     "site": "Open site",
     "code": "Code",
+    "more": "Details",
     "sections": {
       "features": "What it does",
       "why": "Why I built it",

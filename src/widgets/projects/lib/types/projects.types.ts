@@ -1,9 +1,13 @@
-import type { KeyboardEventHandler, ReactNode } from 'react'
+import type { ComponentProps, KeyboardEventHandler, ReactNode } from 'react'
+import type { SegmentedControl } from '@/shared/ui'
+import type { PROJECT_VIEWS } from '../constants'
 
 export type ProjectId = 'swoosh' | 'yourbank' | 'game-2048'
 
 export type ProjectSectionName =
   'features' | 'why' | 'architecture' | 'quality' | 'next'
+
+export type ProjectViewMode = (typeof PROJECT_VIEWS)[number]['value']
 
 export interface Project {
   id: ProjectId
@@ -45,6 +49,8 @@ export interface ProjectTabsProps {
 
 export interface ProjectsSwitcherProps {
   tabsLabel: string
+  viewLabel: string
+  viewOptions: ComponentProps<typeof SegmentedControl<ProjectViewMode>>['options']
   projects: SwitcherProject[]
 }
 
@@ -52,4 +58,5 @@ export interface SwitcherProject {
   id: ProjectId
   name: string
   details: ReactNode
+  card: ReactNode
 }
