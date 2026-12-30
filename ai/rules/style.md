@@ -5,6 +5,9 @@
 - Readable over clever. One file, one responsibility.
 - A comment only for a reason the code can not show.
 - `import type` for imports that are only types.
+- An `interface` for the shape of an object, props included; a `type` for unions and types derived
+  from a value. What adds fields to a type is an `interface` that extends it, not `Type & { … }`.
+  ESLint checks both.
 - The `index` of a module names its exports. `export *` is fine in the inner `index`
   files that collect constants or types.
 - String constants are `as const` objects or arrays, not enums.

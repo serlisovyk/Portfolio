@@ -5,6 +5,18 @@ import nextTs from 'eslint-config-next/typescript'
 const eslintConfig = defineConfig([
   ...nextVitals,
   ...nextTs,
+  {
+    rules: {
+      '@typescript-eslint/consistent-type-definitions': ['error', 'interface'],
+      'no-restricted-syntax': [
+        'error',
+        {
+          selector: 'TSIntersectionType > TSTypeLiteral',
+          message: 'Use `interface X extends Y` instead of `Y & { … }`.',
+        },
+      ],
+    },
+  },
   globalIgnores([
     '.next/**',
     'out/**',

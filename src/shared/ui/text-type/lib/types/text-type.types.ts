@@ -1,10 +1,14 @@
-import { ElementType, HTMLAttributes } from 'react'
+import type { ElementType, HTMLAttributes, ReactNode } from 'react'
 
-export interface BasicTextTypeProps {
-  className?: string
+export interface TextTypeSpeedRange {
+  min: number
+  max: number
+}
+
+export interface TextTypeProps extends HTMLAttributes<HTMLElement> {
   showCursor?: boolean
   hideCursorWhileTyping?: boolean
-  cursorCharacter?: string | React.ReactNode
+  cursorCharacter?: ReactNode
   cursorBlinkDuration?: number
   cursorClassName?: string
   text: string | string[]
@@ -15,10 +19,8 @@ export interface BasicTextTypeProps {
   deletingSpeed?: number
   loop?: boolean
   textColors?: string[]
-  variableSpeed?: { min: number; max: number }
+  variableSpeed?: TextTypeSpeedRange
   onSentenceComplete?: (sentence: string, index: number) => void
   startOnVisible?: boolean
   reverseMode?: boolean
 }
-
-export type TextTypeProps = BasicTextTypeProps & HTMLAttributes<HTMLElement>
