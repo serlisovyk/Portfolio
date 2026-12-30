@@ -1,8 +1,6 @@
 {
   "common": {
     "about": "About",
-    "projects": "Projects",
-    "experience": "Experience",
     "language-switcher": "Language switcher",
     "toggle-theme": "Theme toggle",
     "my": "My",
@@ -10,13 +8,6 @@
     "show-more": "Show more",
     "show-less": "Show less",
     "my-resume": "My resume",
-    "pet": "Pet",
-    "swoosh-text": "A complete online sneaker shop: a catalog with filters, a cart, payments, emails and a Telegram bot that reports new orders. The shop, the admin panel and the API live in one repository.",
-    "swoosh-image-alt": "Home page of the Swoosh shop with a choice of sneaker color",
-    "yourbank-text": "A bank website built without frameworks: four pages, a dark design and careful animations. All in HTML, CSS and plain JavaScript.",
-    "yourbank-image-alt": "Home page of the YourBank website",
-    "2048-text": "The classic puzzle in plain JavaScript: three board sizes, light and dark themes, statistics and a saved best score.",
-    "2048-image-alt": "The 2048 game in the dark theme",
     "name-surname": "Serhii Lisovyk",
     "about-text": "I live in Dnipro. I started from scratch; now I build websites at Symfio and am finishing my degree at Dnipro University of Technology. I like it when a complex interface feels simple. In the evenings I write my own projects and work out how everything runs, all the way down to the server. Certificates and recommendations from colleagues are in my LinkedIn profile.",
     "source-code": "Source code on GitHub (opens in a new tab)"
@@ -127,6 +118,52 @@
           }
         }
       }
+    }
+  },
+  "projects": {
+    "title": "Pet projects",
+    "description": "This is where I look for something new outside of work: I try the backend, databases, payments, deployment and tests. Each project teaches me what everyday tasks do not.",
+    "tabs": "Projects",
+    "site": "Open site",
+    "code": "Code",
+    "sections": {
+      "features": "What it does",
+      "why": "Why I built it",
+      "architecture": "How it works",
+      "quality": "Quality",
+      "next": "What is next"
+    },
+    "swoosh": {
+      "kind": "Online sneaker shop",
+      "description": "A complete shop: a catalog, a cart, payments, emails and a Telegram bot that reports new orders.",
+      "imageAlt": "Home page of the Swoosh shop with a choice of sneaker color",
+      "features": [
+        "Search, sorting and filters by size, price, color and material",
+        "A cart and favorites without an account",
+        "Promo codes, store pickup and courier delivery",
+        "Payment through Stripe in test mode, and refunds",
+        "An account with the order history"
+      ],
+      "architecture": "One repository for the shop, the admin panel and the API: shared types, forms and components live in separate packages. The server speaks GraphQL, the database is PostgreSQL.",
+      "quality": [
+        "Scenarios in Playwright, tests in Jest",
+        "axe and Lighthouse on every push"
+      ],
+      "next": "The API server is not running yet, so the live shop opens without products for now. The admin panel can only sign in."
+    },
+    "yourbank": {
+      "kind": "Multi-page bank website",
+      "description": "Built without frameworks: four pages, a dark design and careful animations.",
+      "imageAlt": "Home page of the YourBank website",
+      "why": "To show that the basics do not rest on React: HTML, CSS and plain JavaScript.",
+      "architecture": "Vite builds the pages, repeated blocks live in Handlebars templates."
+    },
+    "game-2048": {
+      "kind": "Browser game",
+      "description": "The classic puzzle in plain JavaScript, with themes and a saved best score.",
+      "imageAlt": "The 2048 game in the dark theme",
+      "why": "To practice logic and animations without libraries.",
+      "architecture": "Modular CSS and JavaScript, built with Webpack. Works on a phone and a computer."
     }
   }
 }

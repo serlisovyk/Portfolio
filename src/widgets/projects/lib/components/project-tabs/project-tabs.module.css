@@ -1,0 +1,14 @@
+@supports (anchor-scope: --project-tab) {
+  .tabs {
+    anchor-scope: --project-tab;
+  }
+
+  .tabs::after {
+    left: anchor(--project-tab left);
+    right: anchor(--project-tab right);
+  }
+
+  .tab[aria-selected='true'] {
+    anchor-name: --project-tab;
+  }
+}

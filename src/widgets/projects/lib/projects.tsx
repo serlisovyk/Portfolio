@@ -1,22 +1,23 @@
-import { useTranslations } from 'next-intl'
+import { getTranslations } from 'next-intl/server'
 import { SectionHeading } from '@/shared/ui'
-import ProjectCard from './components/projects-card'
+import ProjectDetails from './components/project-details'
+import ProjectsSwitcher from './components/projects-switcher'
 import { PROJECTS } from './constants'
 
-export default function Projects() {
-  const t = useTranslations('common')
+export default async function Projects() {
+  const t = await getTranslations('projects')
+
+  const projects = PROJECTS.map((project) => ({
+    id: project.id,
+    name: project.name,
+    details: <ProjectDetails project={project} />,
+  }))
 
   return (
     <section id="projects" className="section-spacing page-container">
-      <SectionHeading>
-        {t('pet')} {t('projects')}
-      </SectionHeading>
+      <SectionHeading description={t('description')}>{t('title')}</SectionHeading>
 
-      <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
-        {PROJECTS.map((project) => (
-          <ProjectCard key={project.id} project={project} />
-        ))}
-      </div>
+      <ProjectsSwitcher tabsLabel={t('tabs')} projects={projects} />
     </section>
   )
 }
