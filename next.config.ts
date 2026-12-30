@@ -9,6 +9,13 @@ const nextConfig: NextConfig = {
   experimental: {
     agentUpgrade: false,
   },
+  turbopack: {
+    rules: {
+      '*.css': {
+        loaders: ['@tailwindcss/turbopack'],
+      },
+    },
+  },
   images: {
     formats: ['image/avif', 'image/webp'],
   },
