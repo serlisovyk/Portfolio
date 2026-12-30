@@ -53,6 +53,7 @@ html.dark {
   --text-hero: clamp(2.875rem, 6vw, 6.5rem);
   --text-title: clamp(2.375rem, 4.6vw, 4.75rem);
   --text-lead: clamp(1.125rem, 1.25vw, 1.3125rem);
+  --text-subtitle: clamp(1.1875rem, 1.4vw, 1.4375rem);
 
   --spacing-heading: clamp(2.25rem, 4vw, 4rem);
 
@@ -90,6 +91,14 @@ html.dark {
 
     @variant lg {
       font-size: 1.125rem;
+    }
+  }
+
+  summary {
+    list-style: none;
+
+    &::-webkit-details-marker {
+      display: none;
     }
   }
 

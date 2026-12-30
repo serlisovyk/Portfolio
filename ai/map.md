@@ -46,7 +46,7 @@ Where things are. How to write them: `ai/rules/`. Why they are so: `ai/decisions
 | `shared/providers`                | Providers of the whole app                         |
 | `shared/theme`                    | Theme provider and the class on `html`             |
 | `shared/types`                    | Types used by several modules                      |
-| `shared/ui`                       | Button, tags, two headings, typed text and JSON-LD |
+| `shared/ui`                       | Button, tags, headings, switch, accordion and more |
 | `shared/utils`                    | `cn`, cookies                                      |
 
 ## Left out on purpose

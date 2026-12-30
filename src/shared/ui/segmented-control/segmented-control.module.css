@@ -1,0 +1,25 @@
+.option[aria-pressed='true'] {
+  background: var(--bg);
+}
+
+@supports (anchor-scope: --segment) {
+  .group {
+    anchor-scope: --segment;
+  }
+
+  .group::before {
+    content: '';
+    position: absolute;
+    inset: anchor(--segment top) anchor(--segment right) anchor(--segment bottom)
+      anchor(--segment left);
+    z-index: -1;
+    border-radius: 9999px;
+    background: var(--bg);
+    transition: inset 0.5s cubic-bezier(0.3, 0, 0.1, 1);
+  }
+
+  .option[aria-pressed='true'] {
+    background: none;
+    anchor-name: --segment;
+  }
+}
