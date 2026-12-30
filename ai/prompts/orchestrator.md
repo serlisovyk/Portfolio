@@ -17,9 +17,11 @@ Read `AGENTS.md`, `ai/workflow.md` (above all "Several tasks at once") and `ai/m
 2. **Agree.** Read every task in full. Send the author one message: the tasks, why they fit
    together, the questions with options and your recommendation, «решить в плане» included.
    Wait for the answer and put it into the tasks under «Решения автора (<date>)».
-3. **Start.** One agent per task, in the background, each in its own worktree. Its message is
-   the text of `ai/prompts/task.md` with the number, the author's answers, the files that
-   other tasks of the batch also touch, and a free port for its dev server.
+3. **Start.** One agent per task, in the background, each in its own worktree, on Sonnet unless
+   the author names another model. In Claude Code: the Agent tool with `isolation: "worktree"`
+   and `model: "sonnet"`. Its message is the text of `ai/prompts/task.md` with the number, the
+   author's answers, the files that other tasks of the batch also touch, and a free port for
+   its dev server.
 4. **Pass questions on.** Give them to the author word for word and the answers back to the
    same agent. Do not answer for the author.
 5. **Review.** Read each whole diff yourself with `ai/skills/self-review.md` and run the
