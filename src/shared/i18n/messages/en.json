@@ -153,7 +153,7 @@
         "Scenarios in Playwright, tests in Jest",
         "axe and Lighthouse on every push"
       ],
-      "next": "The API server is not running yet, so the live shop opens without products for now. The admin panel can only sign in."
+      "next": "The API server is not running yet, so the live shop opens without products for now. The admin panel is not published yet either."
     },
     "yourbank": {
       "kind": "Multi-page bank website",
