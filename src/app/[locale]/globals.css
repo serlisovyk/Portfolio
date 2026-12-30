@@ -73,6 +73,7 @@ html.dark {
   --spacing-clock: 6.5ch;
   --text-hero-low: clamp(2.875rem, 5vw, 5rem);
   --spacing-badge: 3rem;
+  --spacing-viewer: min(100vw - 1.5rem, (100dvh - 10rem) * 1.6, 93.75rem);
   --spacing-pinned: calc(var(--spacing-header) + 2.5rem);
 
   --leading-heading: 1.03;
@@ -147,6 +148,10 @@ html.dark {
     &[open]::details-content {
       height: auto;
     }
+  }
+
+  html:has(dialog:modal) {
+    overflow: hidden;
   }
 
   summary {

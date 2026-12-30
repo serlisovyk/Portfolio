@@ -1,4 +1,4 @@
-import type { ComponentProps, KeyboardEventHandler, ReactNode } from 'react'
+import type { ComponentProps, KeyboardEventHandler, ReactNode, Ref } from 'react'
 import type { SegmentedControl } from '@/shared/ui'
 import type { PROJECT_VIEWS } from '../constants'
 
@@ -53,6 +53,15 @@ export interface ArrowButtonProps {
   direction: 'previous' | 'next'
   className?: string
   onClick: () => void
+}
+
+export interface LightboxProps {
+  ref: Ref<HTMLDialogElement>
+  slide?: Slide
+  counter: string
+  onClose: () => void
+  onPrevious: () => void
+  onNext: () => void
 }
 
 export interface ProjectSectionProps {

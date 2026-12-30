@@ -132,6 +132,9 @@
     },
     "previous": "Previous picture",
     "next": "Next picture",
+    "open": "Open full screen",
+    "close": "Close",
+    "viewer": "Picture viewer",
     "counter": "{caption}, {current} of {total}",
     "swoosh": {
       "kind": "Online sneaker shop",
