@@ -8,7 +8,7 @@ export default function ProjectActions({ demo, repository }: ProjectActionsProps
         href={repository}
         target="_blank"
         rel="noopener noreferrer"
-        className="border-primary/40 bg-primary/10 theme-transition focus-visible:ring-primary/50 focus-visible:ring-offset-background inline-flex items-center gap-2 rounded-md border px-4 py-2 font-medium hover:opacity-70 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none"
+        className="border-outline-strong theme-transition inline-flex items-center gap-2 rounded-md border px-4 py-2 font-medium hover:opacity-70"
       >
         GitHub
       </Link>
@@ -17,7 +17,7 @@ export default function ProjectActions({ demo, repository }: ProjectActionsProps
         href={demo}
         target="_blank"
         rel="noopener noreferrer"
-        className="btn-gradient focus-visible:ring-primary/50 focus-visible:ring-offset-background rounded-md px-4 py-2 text-white transition duration-300 hover:opacity-90 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none"
+        className="bg-primary rounded-md px-4 py-2 text-white transition duration-300 hover:opacity-90"
       >
         Demo
       </Link>

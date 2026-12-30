@@ -17,10 +17,7 @@ export default function Skills() {
   const hasMore = SKILLS_ITEMS.length > PREVIEW_COUNT
 
   return (
-    <section
-      id="skills"
-      className="text-foreground mx-auto scroll-mt-24 pb-30 md:pb-45 lg:pb-60"
-    >
+    <section id="skills" className="section-spacing page-container">
       <SectionHeading className="mb-10 items-center text-center">
         <IoSettings /> <span className="font-normal">{t('my')}</span> {t('skills')}
       </SectionHeading>
@@ -32,7 +29,7 @@ export default function Skills() {
           <div
             key={text}
             data-skill-card
-            className="border-outline bg-surface hover:border-primary hover:bg-surface/80 flex h-46 w-46 cursor-default flex-col items-center justify-center gap-5 rounded-md border p-5 text-center transition-colors duration-300"
+            className="border-outline bg-surface hover:border-accent hover:bg-surface/80 flex h-46 w-46 cursor-default flex-col items-center justify-center gap-5 rounded-md border p-5 text-center transition-colors duration-300"
           >
             {icon}
             <span className="text-muted text-xl">{text}</span>

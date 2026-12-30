@@ -7,7 +7,7 @@ export default function Footer() {
   const t = useTranslations('common')
 
   return (
-    <footer className="border-foreground/25 text-foreground/80 flex items-center justify-center gap-1 border-t py-6 text-sm">
+    <footer className="border-outline text-muted flex items-center justify-center gap-1 border-t py-6 text-sm">
       <p>
         {t('name-surname')} · <CurrentYear buildYear={new Date().getFullYear()} />
       </p>
@@ -18,7 +18,7 @@ export default function Footer() {
         rel="noopener noreferrer"
         aria-label={t('source-code')}
         title={t('source-code')}
-        className="hover:text-foreground focus-visible:ring-primary/50 focus-visible:ring-offset-background inline-flex size-10 items-center justify-center rounded-md transition-colors duration-300 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none"
+        className="hover:text-foreground inline-flex size-10 items-center justify-center rounded-md transition-colors duration-300"
       >
         <SiGithub size={20} aria-hidden="true" />
       </a>

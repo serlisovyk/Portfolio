@@ -10,11 +10,8 @@ export default function About() {
   const t = useTranslations('common')
 
   return (
-    <section
-      id="about"
-      className="scroll-mt-24 px-4 pb-20 md:px-10 md:pb-35 lg:pb-50"
-    >
-      <div className="mx-auto flex max-w-7xl flex-col items-center gap-10 lg:gap-14">
+    <section id="about" className="section-spacing page-container">
+      <div className="flex flex-col items-center gap-10 lg:gap-14">
         <SectionHeading className="items-center text-center">
           <IoPerson /> {t('about')}
         </SectionHeading>

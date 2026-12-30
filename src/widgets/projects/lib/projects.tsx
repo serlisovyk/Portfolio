@@ -8,16 +8,13 @@ export default function Projects() {
   const t = useTranslations('common')
 
   return (
-    <section
-      id="projects"
-      className="text-foreground scroll-mt-24 px-4 pb-20 md:pb-35 lg:pb-50"
-    >
+    <section id="projects" className="section-spacing page-container">
       <SectionHeading className="mb-10 items-center text-center">
         <IoCodeSlash /> <span className="font-normal">{t('pet')}</span>
         {t('projects')}
       </SectionHeading>
 
-      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-8 lg:grid-cols-3">
+      <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
         {PROJECTS.map((project) => (
           <ProjectCard key={project.id} project={project} />
         ))}

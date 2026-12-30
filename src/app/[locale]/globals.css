@@ -1,53 +1,100 @@
 @import 'tailwindcss';
 
 :root {
-  --bg: #f5f6f8;
+  --bg: #f5f3ef;
   --surface: #ffffff;
-  --text: #0b0b0f;
-  --muted: #6b7280;
-  --outline: #8b95a9;
-  --brand: #7c3aed;
-  --brand-fg: #0b0b0f;
-  --accent: #2563eb;
-  --accent-2: #60a5fa;
-  --glow: #9d4edd;
+  --surface-strong: #eae6df;
+  --outline: #dcd7ce;
+  --outline-strong: #b9b3a8;
+  --text: #161412;
+  --text-soft: #2e2a26;
+  --muted: #534e47;
+  --brand: #ff4f00;
+  --primary: #d64200;
+  --accent: #ba3900;
+  --header-height: 4.375rem;
   --theme-transition-duration: 0.3s;
   --theme-transition-easing: ease;
+
+  @variant lg {
+    --header-height: 5rem;
+  }
 }
 
 html.dark {
-  --bg: #0e1014;
-  --surface: #141822;
-  --text: #f3f4f6;
-  --muted: #9ca3af;
-  --outline: #232533;
-  --brand: #7c3aed;
-  --brand-fg: #0b0b0f;
-  --accent: #3b82f6;
-  --accent-2: #60a5fa;
-  --glow: #a36df2;
+  --bg: #111111;
+  --surface: #1a1a1a;
+  --surface-strong: #242424;
+  --outline: #313131;
+  --outline-strong: #4a4a4a;
+  --text: #f4f2ef;
+  --text-soft: #dedbd6;
+  --muted: #bab6b0;
+  --accent: #ff6d30;
+}
+
+@theme inline {
+  --font-sans: var(--font-onest), 'Segoe UI', system-ui, sans-serif;
 }
 
 @theme {
   --color-background: var(--bg);
   --color-surface: var(--surface);
-  --color-foreground: var(--text);
+  --color-surface-strong: var(--surface-strong);
   --color-outline: var(--outline);
-  --color-primary: var(--brand);
-  --color-primary-contrast: var(--brand-fg);
+  --color-outline-strong: var(--outline-strong);
+  --color-foreground: var(--text);
+  --color-foreground-soft: var(--text-soft);
+  --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --color-primary: var(--primary);
   --color-accent: var(--accent);
-  --color-accent-2: var(--accent-2);
-  --color-glow: var(--glow);
+
+  --text-hero: clamp(2.875rem, 6vw, 6.5rem);
+  --text-title: clamp(2.375rem, 4.6vw, 4.75rem);
+  --text-lead: clamp(1.125rem, 1.25vw, 1.3125rem);
+
+  --leading-heading: 1.03;
+  --tracking-heading: -0.035em;
 }
 
-body {
-  background: var(--bg);
-  color: var(--text);
-  transition:
-    background-color var(--theme-transition-duration) var(--theme-transition-easing),
-    color var(--theme-transition-duration) var(--theme-transition-easing),
-    border-color var(--theme-transition-duration) var(--theme-transition-easing);
-  font-family: var(--font-inter), Arial, sans-serif;
+@utility page-container {
+  width: min(102.5rem, 100% - 2 * clamp(1.25rem, 4.2vw, 5.25rem));
+  margin-inline: auto;
+}
+
+@utility section-spacing {
+  padding-block: 3.25rem;
+
+  @variant lg {
+    padding-block: clamp(5rem, 8.5vw, 9.375rem);
+  }
+}
+
+@layer base {
+  html {
+    scroll-padding-top: calc(var(--header-height) + 1.25rem);
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    transition:
+      background-color var(--theme-transition-duration)
+        var(--theme-transition-easing),
+      color var(--theme-transition-duration) var(--theme-transition-easing);
+
+    @variant lg {
+      font-size: 1.125rem;
+    }
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
 }
 
 .theme-transition {
@@ -61,7 +108,15 @@ body {
     stroke var(--theme-transition-duration) var(--theme-transition-easing);
 }
 
-.btn-gradient {
-  background-image: linear-gradient(90deg, var(--brand), var(--accent));
-  color: #fff;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }

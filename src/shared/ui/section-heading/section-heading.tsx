@@ -1,14 +1,17 @@
+import HeadingTag from '@/shared/ui/heading-tag'
+import { cn } from '@/shared/utils'
 import { SectionHeadingProps } from './types'
 
 export default function SectionHeading({
   children,
-  className = '',
+  className,
 }: SectionHeadingProps) {
   return (
-    <h2
-      className={`flex justify-center gap-3 text-3xl font-bold md:text-4xl ${className}`}
+    <HeadingTag
+      as="h2"
+      className={cn('text-title flex justify-center gap-3', className)}
     >
       {children}
-    </h2>
+    </HeadingTag>
   )
 }

@@ -12,12 +12,12 @@ export default function HeaderNavigation() {
           <li key={text}>
             <Link
               href={href}
-              className="group text-muted hover:text-primary focus-visible:text-primary theme-transition relative inline-block whitespace-nowrap focus-visible:outline-none"
+              className="group text-muted hover:text-accent theme-transition relative inline-block whitespace-nowrap"
             >
               {t(text)}
               <span
                 aria-hidden
-                className="bg-primary absolute -bottom-0.5 left-0 h-0.5 w-full origin-left scale-x-0 transition-transform duration-400 group-hover:scale-x-100 group-focus-visible:scale-x-100"
+                className="bg-brand absolute -bottom-0.5 left-0 h-0.5 w-full origin-left scale-x-0 transition-transform duration-400 group-hover:scale-x-100"
               />
             </Link>
           </li>

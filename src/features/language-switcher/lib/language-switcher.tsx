@@ -47,10 +47,10 @@ export default function LanguageSwitcher() {
             disabled={isPending}
             onClick={() => setLocale(code)}
             className={cn(
-              'cursor-pointer rounded-none px-3.5 py-2.5 text-sm leading-none font-semibold transition-[background-color,box-shadow,opacity] duration-300 first:rounded-l-md last:rounded-r-md focus-visible:z-10 focus-visible:outline-none',
+              'cursor-pointer rounded-none px-3.5 py-2.5 text-sm leading-none font-semibold transition-[background-color,opacity] duration-300 first:rounded-l-md last:rounded-r-md focus-visible:z-10',
               activeLanguage
-                ? 'btn-gradient text-white shadow-[0_0_0_2px_rgba(124,58,237,0.35)] hover:opacity-90 focus-visible:shadow-[0_0_0_2px_rgba(124,58,237,0.85)]'
-                : 'hover:bg-primary/20 hover:text-foreground focus-visible:bg-primary/20 bg-transparent shadow-[0_0_0_0_rgba(0,0,0,0)] focus-visible:shadow-[0_0_0_2px_rgba(124,58,237,0.65)]',
+                ? 'bg-primary text-white hover:opacity-90'
+                : 'hover:bg-surface-strong bg-transparent',
             )}
           >
             {label}

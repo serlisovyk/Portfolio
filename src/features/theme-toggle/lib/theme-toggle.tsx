@@ -29,7 +29,7 @@ export default function ThemeToggle() {
       data-theme={currentTheme}
       data-next-theme={nextTheme}
       title={`${t('toggle-theme')}: ${currentTheme}`}
-      className="group border-outline bg-surface text-foreground hover:border-primary hover:text-primary focus-visible:ring-primary/50 theme-transition inline-flex h-12 w-12 cursor-pointer items-center justify-center rounded-full border focus-visible:ring-2 focus-visible:outline-none"
+      className="group border-outline bg-surface text-foreground hover:border-accent theme-transition inline-flex h-12 w-12 cursor-pointer items-center justify-center rounded-full border"
     >
       <Sun
         size={24}

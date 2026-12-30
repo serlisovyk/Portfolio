@@ -1,3 +1,3 @@
 export const BUTTON_VARIANTS = {
-  primary: 'btn-gradient text-white hover:opacity-70',
+  primary: 'bg-primary text-white hover:opacity-70',
 }

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
+import { Onest } from 'next/font/google'
 import { setRequestLocale } from 'next-intl/server'
 import { getCurrentLocale, routing } from '@/shared/i18n'
 import Providers from '@/shared/providers'
@@ -15,11 +15,10 @@ import {
 import { generateMetadataProps, RootLayoutProps } from '@/shared/types'
 import './globals.css'
 
-const interSans = Inter({
+const onest = Onest({
   subsets: ['latin', 'cyrillic'],
   display: 'swap',
-  weight: ['400', '500', '600'],
-  variable: '--font-inter',
+  variable: '--font-onest',
 })
 
 export const dynamicParams = false
@@ -79,7 +78,7 @@ export default async function RootLayout({ children, params }: RootLayoutProps) 
   return (
     <html
       lang={currentLocale}
-      className="scroll-smooth"
+      className={`${onest.variable} scroll-smooth`}
       data-scroll-behavior="smooth"
       suppressHydrationWarning
     >
@@ -88,7 +87,7 @@ export default async function RootLayout({ children, params }: RootLayoutProps) 
         <JsonLd data={websiteJsonLd} />
         <JsonLd data={homepageJsonLd} />
       </head>
-      <body className={`${interSans.variable} antialiased`}>
+      <body className="antialiased">
         <Providers>{children}</Providers>
       </body>
     </html>

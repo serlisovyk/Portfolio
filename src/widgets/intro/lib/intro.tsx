@@ -2,11 +2,11 @@ import Image from 'next/image'
 import { useTranslations } from 'next-intl'
 import { HiOutlineMapPin } from 'react-icons/hi2'
 import Socials from '@/features/socials'
+import HeadingTag from '@/shared/ui/heading-tag'
 import TextType from '@/shared/ui/text-type'
 import Button from '@/shared/ui/button'
 import { RESUME_LINK } from '@/shared/constants'
 import { INTRO_TYPING_TEXTS } from './constants'
-import styles from './intro.module.css'
 
 export default function Intro() {
   const t = useTranslations('common')
@@ -16,7 +16,7 @@ export default function Intro() {
       <div className="flex flex-col items-center justify-center gap-16 lg:flex-row xl:gap-30">
         <div className="text-foreground max-w-xl">
           <div className="mb-5 text-2xl leading-snug sm:mb-6 sm:text-5xl">
-            <h1>{t('greeting')}</h1>
+            <HeadingTag as="h1">{t('greeting')}</HeadingTag>
             <TextType
               text={INTRO_TYPING_TEXTS}
               typingSpeed={75}
@@ -24,7 +24,7 @@ export default function Intro() {
               showCursor={true}
               as="span"
               cursorCharacter="|"
-              className={styles.heroGradient}
+              className="text-accent"
             />
           </div>
           <p className="text-muted mb-5 text-lg sm:mb-8 sm:text-xl">

@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import { useTranslations } from 'next-intl'
+import HeadingTag from '@/shared/ui/heading-tag'
 import Tags from '@/shared/ui/tags'
 import ProjectActions from '../project-actions'
 import { ProjectCardProps } from '../../types'
@@ -24,14 +25,16 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             src={imageSrc}
             alt={t(imageAlt)}
             fill
-            sizes="(min-width: 1024px) 340px, 100vw"
+            sizes="(min-width: 1024px) 26vw, 100vw"
             className="object-cover"
           />
         </div>
       </div>
 
       <div className="text-foreground flex flex-1 flex-col">
-        <h3 className="mb-2 text-xl font-semibold md:text-2xl">{title}</h3>
+        <HeadingTag as="h3" className="mb-2 text-xl md:text-2xl">
+          {title}
+        </HeadingTag>
 
         <p className="text-muted mb-3">{t(text)}</p>
 
