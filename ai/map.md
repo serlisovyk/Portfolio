@@ -12,6 +12,7 @@ Where things are. How to write them: `ai/rules/`. Why they are so: `ai/decisions
 | `next.config.ts`     | Next.js with Tailwind, next-intl and the security headers   |
 | `eslint.config.mjs`  | ESLint with the presets of Next.js                          |
 | `.size-limit.json`   | How large the build and the pictures may be                 |
+| `.github/workflows/` | Checks on every push, and the audit of packages             |
 | `.husky/`            | The hook before a commit; it runs `lint-staged`             |
 | `.lintstagedrc.json` | What the hook runs on which files                           |
 | `.prettierrc`        | Formatting                                                  |

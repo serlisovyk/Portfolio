@@ -81,6 +81,8 @@ npm run build
 npm run size
 ```
 
+- CI runs the same on every push, and `npm audit`. Vercel does not wait for it, so the checks
+  run here before a push of `main`.
 - `npm run format` fixes the formatting.
 - `size` measures the last build. A limit is raised only with a reason, see
   `ai/decisions/2026-12-30-size-limits.md`.

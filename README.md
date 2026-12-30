@@ -147,6 +147,18 @@ Check the size of the build, after `npm run build`:
 npm run size
 ```
 
+## 🔄 CI
+
+Every push runs two [GitHub Actions](.github/workflows):
+
+- [`ci.yml`](.github/workflows/ci.yml): formatting, linter, types, build and the size limits
+  from [`.size-limit.json`](.size-limit.json).
+- [`audit.yml`](.github/workflows/audit.yml): known vulnerabilities in the packages, also once
+  a week. A high or critical one in a package of the site fails the run.
+
+`main` deploys to Vercel by itself, other branches get a preview. Vercel does not wait for these
+checks.
+
 ## 🌍 Routes
 
 ```http

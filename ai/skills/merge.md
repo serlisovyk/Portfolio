@@ -56,7 +56,7 @@ Run `npm ci` if the lockfile changed, then the checks once on `main`.
 ## 4. Push
 
 A push deploys the site. Push only if the author agreed to it, never with `--force`. Then wait
-for the deployment, open https://www.serlisovyk.dev and look at what changed.
+for the deployment and for CI, open https://www.serlisovyk.dev and look at what changed.
 
 ## 5. Clean up
 
