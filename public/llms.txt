@@ -35,5 +35,6 @@ This site presents Serhii Lisovyk's skills, commercial experience, selected proj
 ## Contact
 
 - Email: serlisovyk.dev@gmail.com
+- Resume: https://www.serlisovyk.dev/Serhii-Lisovyk-CV.pdf
 - GitHub: https://github.com/serlisovyk
 - LinkedIn: https://www.linkedin.com/in/serhii-lisovyk-b43a4b29b/

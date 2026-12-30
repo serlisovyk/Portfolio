@@ -7,3 +7,5 @@ export const LINKEDIN_LINK = 'https://www.linkedin.com/in/serhii-lisovyk-b43a4b2
 export const TELEGRAM_LINK = 'https://t.me/serlisovyk'
 
 export const INSTAGRAM_LINK = 'https://www.instagram.com/serlisovyk/'
+
+export const RESUME_LINK = '/Serhii-Lisovyk-CV.pdf'

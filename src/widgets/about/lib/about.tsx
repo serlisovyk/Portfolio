@@ -4,6 +4,7 @@ import { IoPerson } from 'react-icons/io5'
 import Socials from '@/features/socials'
 import Button from '@/shared/ui/button'
 import SectionHeading from '@/shared/ui/section-heading'
+import { RESUME_LINK } from '@/shared/constants'
 
 export default function About() {
   const t = useTranslations('common')
@@ -24,7 +25,7 @@ export default function About() {
               {t('about-text')}
             </p>
             <Socials />
-            <Button text={t('my-resume')} className="mt-5" />
+            <Button text={t('my-resume')} href={RESUME_LINK} className="mt-5" />
           </div>
 
           <Image

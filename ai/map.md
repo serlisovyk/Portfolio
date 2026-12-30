@@ -14,7 +14,7 @@ Where things are. How to write them: `ai/rules/`. Why they are so: `ai/decisions
 | `eslint.config.mjs`  | ESLint with the presets of Next.js                          |
 | `.prettierrc`        | Formatting                                                  |
 | `.env.sample`        | The required environment variables                          |
-| `public/`            | Photo, logos of companies, pictures of projects, `llms.txt` |
+| `public/`            | Photo, CV, logos of companies, project pictures, `llms.txt` |
 
 ## `src`
 
