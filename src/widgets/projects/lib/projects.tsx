@@ -1,5 +1,4 @@
 import { useTranslations } from 'next-intl'
-import { IoCodeSlash } from 'react-icons/io5'
 import SectionHeading from '@/shared/ui/section-heading'
 import ProjectCard from './components/projects-card'
 import { PROJECTS } from './constants'
@@ -9,9 +8,8 @@ export default function Projects() {
 
   return (
     <section id="projects" className="section-spacing page-container">
-      <SectionHeading className="mb-10 items-center text-center">
-        <IoCodeSlash /> <span className="font-normal">{t('pet')}</span>
-        {t('projects')}
+      <SectionHeading>
+        {t('pet')} {t('projects')}
       </SectionHeading>
 
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">

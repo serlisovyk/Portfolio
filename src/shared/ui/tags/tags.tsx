@@ -1,12 +1,17 @@
-import Tag from './tag'
-import { TagsProps } from './types'
+import { cn } from '@/shared/utils'
+import type { TagsProps } from './types'
 
-export default function Tags({ items }: TagsProps) {
+export default function Tags({ items, className }: TagsProps) {
   return (
-    <div className="mt-3 flex flex-wrap gap-2">
+    <ul role="list" className={cn('flex flex-wrap gap-2', className)}>
       {items.map((item) => (
-        <Tag key={item} label={item} />
+        <li
+          key={item}
+          className="bg-surface-strong text-foreground rounded-full px-4 py-1.5 leading-snug font-medium"
+        >
+          {item}
+        </li>
       ))}
-    </div>
+    </ul>
   )
 }

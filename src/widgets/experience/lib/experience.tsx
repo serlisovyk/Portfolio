@@ -1,7 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { useTranslations } from 'next-intl'
-import { IoTime } from 'react-icons/io5'
 import Tags from '@/shared/ui/tags'
 import HeadingTag from '@/shared/ui/heading-tag'
 import SectionHeading from '@/shared/ui/section-heading'
@@ -12,9 +11,7 @@ export default function Experience() {
 
   return (
     <section id="experience" className="section-spacing page-container">
-      <SectionHeading className="mb-10 items-center text-center">
-        <IoTime /> {t('experience')}
-      </SectionHeading>
+      <SectionHeading>{t('experience')}</SectionHeading>
 
       <ol className="space-y-12">
         {EXPERIENCE_ITEMS.map((item) => (
@@ -71,7 +68,7 @@ export default function Experience() {
                 {t(item.text)}
               </p>
 
-              <Tags items={item.technologies} />
+              <Tags items={item.technologies} className="mt-3" />
             </div>
           </li>
         ))}

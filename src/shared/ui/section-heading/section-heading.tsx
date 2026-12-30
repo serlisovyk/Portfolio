@@ -1,17 +1,21 @@
 import HeadingTag from '@/shared/ui/heading-tag'
-import { cn } from '@/shared/utils'
-import { SectionHeadingProps } from './types'
+import type { SectionHeadingProps } from './types'
 
 export default function SectionHeading({
   children,
-  className,
+  description,
 }: SectionHeadingProps) {
   return (
-    <HeadingTag
-      as="h2"
-      className={cn('text-title flex justify-center gap-3', className)}
-    >
-      {children}
-    </HeadingTag>
+    <div className="mb-heading">
+      <HeadingTag as="h2" className="text-title">
+        {children}
+      </HeadingTag>
+
+      {description && (
+        <p className="text-lead text-foreground-soft mt-5 max-w-2xl">
+          {description}
+        </p>
+      )}
+    </div>
   )
 }

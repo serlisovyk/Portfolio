@@ -1,6 +1,6 @@
-import { ReactNode } from 'react'
+import type { ReactNode } from 'react'
 
 export interface SectionHeadingProps {
   children: ReactNode
-  className?: string
+  description?: ReactNode
 }

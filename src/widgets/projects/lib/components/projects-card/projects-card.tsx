@@ -39,7 +39,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         <p className="text-muted mb-3">{t(text)}</p>
 
         <div className="mt-auto pt-4">
-          <Tags items={tags} />
+          <Tags items={tags} className="mt-3" />
           <ProjectActions demo={demo} repository={repository} />
         </div>
       </div>

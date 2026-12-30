@@ -1,6 +1,5 @@
 import Image from 'next/image'
 import { useTranslations } from 'next-intl'
-import { IoPerson } from 'react-icons/io5'
 import Socials from '@/features/socials'
 import { ButtonLink } from '@/shared/ui/button'
 import SectionHeading from '@/shared/ui/section-heading'
@@ -11,32 +10,28 @@ export default function About() {
 
   return (
     <section id="about" className="section-spacing page-container">
-      <div className="flex flex-col items-center gap-10 lg:gap-14">
-        <SectionHeading className="items-center text-center">
-          <IoPerson /> {t('about')}
-        </SectionHeading>
+      <SectionHeading>{t('about')}</SectionHeading>
 
-        <div className="flex flex-col items-center justify-center gap-10 lg:flex-row lg:items-start lg:gap-12 xl:gap-16">
-          <div className="order-2 flex max-w-3xl flex-col items-center lg:order-1 lg:max-w-[720px] lg:items-start">
-            <p className="text-muted mb-5 text-center text-lg md:text-xl lg:text-left">
-              {t('about-text')}
-            </p>
-            <Socials />
-            <ButtonLink href={RESUME_LINK} className="mt-5">
-              {t('my-resume')}
-            </ButtonLink>
-          </div>
-
-          <Image
-            src="/profile.jpg"
-            alt=""
-            width={500}
-            height={500}
-            sizes="(max-width: 640px) calc(100vw - 2rem), 500px"
-            aria-hidden
-            className="order-1 h-auto w-full max-w-[500px] shrink-0 rounded-full lg:order-2"
-          />
+      <div className="flex flex-col items-center justify-center gap-10 lg:flex-row lg:items-start lg:gap-12 xl:gap-16">
+        <div className="order-2 flex max-w-3xl flex-col items-center lg:order-1 lg:max-w-[720px] lg:items-start">
+          <p className="text-muted mb-5 text-center text-lg md:text-xl lg:text-left">
+            {t('about-text')}
+          </p>
+          <Socials />
+          <ButtonLink href={RESUME_LINK} className="mt-5">
+            {t('my-resume')}
+          </ButtonLink>
         </div>
+
+        <Image
+          src="/profile.jpg"
+          alt=""
+          width={500}
+          height={500}
+          sizes="(max-width: 640px) calc(100vw - 2rem), 500px"
+          aria-hidden
+          className="order-1 h-auto w-full max-w-[500px] shrink-0 rounded-full lg:order-2"
+        />
       </div>
     </section>
   )

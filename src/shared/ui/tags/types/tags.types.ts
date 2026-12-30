@@ -1,7 +1,4 @@
 export interface TagsProps {
-  items: string[]
-}
-
-export interface TagProps {
-  label: string
+  items: readonly string[]
+  className?: string
 }

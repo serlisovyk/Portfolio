@@ -1,7 +1,6 @@
 'use client'
 
 import { useTranslations } from 'next-intl'
-import { IoSettings } from 'react-icons/io5'
 import Button from '@/shared/ui/button'
 import SectionHeading from '@/shared/ui/section-heading'
 import { useSkillsAnimation } from './hooks'
@@ -18,8 +17,8 @@ export default function Skills() {
 
   return (
     <section id="skills" className="section-spacing page-container">
-      <SectionHeading className="mb-10 items-center text-center">
-        <IoSettings /> <span className="font-normal">{t('my')}</span> {t('skills')}
+      <SectionHeading>
+        {t('my')} {t('skills')}
       </SectionHeading>
       <div
         ref={gridRef}

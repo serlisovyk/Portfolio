@@ -54,6 +54,8 @@ html.dark {
   --text-title: clamp(2.375rem, 4.6vw, 4.75rem);
   --text-lead: clamp(1.125rem, 1.25vw, 1.3125rem);
 
+  --spacing-heading: clamp(2.25rem, 4vw, 4rem);
+
   --leading-heading: 1.03;
   --tracking-heading: -0.035em;
 }
