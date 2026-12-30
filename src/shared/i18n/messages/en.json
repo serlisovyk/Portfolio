@@ -135,10 +135,14 @@
     "open": "Open full screen",
     "close": "Close",
     "viewer": "Picture viewer",
+    "play": "Play the recording",
+    "pause": "Pause the recording",
+    "video": "Video",
     "counter": "{caption}, {current} of {total}",
     "swoosh": {
       "kind": "Online sneaker shop",
       "description": "A complete shop: a catalog, a cart, payments, emails and a Telegram bot that reports new orders.",
+      "recording": "A quick tour of the shop",
       "pictures": [
         "Home page: choosing a color",
         "Catalog and filters",
@@ -162,6 +166,7 @@
     "yourbank": {
       "kind": "Multi-page bank website",
       "description": "Built without frameworks: four pages, a dark design and careful animations.",
+      "recording": "A tour of the home page",
       "pictures": ["Home page", "Who the bank is for", "About the bank", "Careers"],
       "why": "To show that the basics do not rest on React: HTML, CSS and plain JavaScript.",
       "architecture": "Vite builds the pages, repeated blocks live in Handlebars templates."
@@ -169,6 +174,7 @@
     "game-2048": {
       "kind": "Browser game",
       "description": "The classic puzzle in plain JavaScript, with themes and a saved best score.",
+      "recording": "Gameplay and theme switch",
       "pictures": [
         "Dark theme",
         "Light theme",

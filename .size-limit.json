@@ -9,7 +9,7 @@
     "name": "CSS",
     "path": ".next/static/**/*.css",
     "gzip": true,
-    "limit": "10 kB"
+    "limit": "11 kB"
   },
   {
     "name": "Fonts",
@@ -24,6 +24,13 @@
     "gzip": false,
     "brotli": false,
     "limit": "550 kB"
+  },
+  {
+    "name": "Videos",
+    "path": "public/**/*.mp4",
+    "gzip": false,
+    "brotli": false,
+    "limit": "430 kB"
   },
   {
     "name": "CV",

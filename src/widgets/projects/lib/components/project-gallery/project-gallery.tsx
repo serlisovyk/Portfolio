@@ -7,6 +7,7 @@ import ArrowButton from '../arrow-button'
 import GalleryThumbnail from '../gallery-thumbnail'
 import Lightbox from '../lightbox'
 import ProjectPicture from '../project-picture'
+import Recording from '../recording'
 import { PICTURE_SIZES } from '../../constants'
 import { useSlides } from '../../hooks'
 import type { SlidesProps } from '../../types'
@@ -17,7 +18,7 @@ export default function ProjectGallery({ slides }: SlidesProps) {
   const dialogRef = useRef<HTMLDialogElement>(null)
   const t = useTranslations('projects')
 
-  const { src, alt, caption } = slides[index]
+  const { src, alt, caption, video } = slides[index]
   const counter = t('counter', {
     caption,
     current: index + 1,
@@ -36,6 +37,8 @@ export default function ProjectGallery({ slides }: SlidesProps) {
         <div className="border-outline overflow-hidden rounded-3xl border">
           <ProjectPicture src={src} alt={alt} sizes={PICTURE_SIZES.stage} />
         </div>
+
+        {video && !isOpen && <Recording key={video} src={video} />}
 
         <button
           type="button"

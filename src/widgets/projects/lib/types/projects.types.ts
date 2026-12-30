@@ -31,6 +31,7 @@ export interface Slide {
   src: string
   alt: string
   caption: string
+  video?: string
 }
 
 export interface ProjectPictureProps {
@@ -53,6 +54,10 @@ export interface ArrowButtonProps {
   direction: 'previous' | 'next'
   className?: string
   onClick: () => void
+}
+
+export interface RecordingProps {
+  src: string
 }
 
 export interface LightboxProps {

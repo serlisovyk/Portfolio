@@ -1,7 +1,7 @@
-export function withViewTransition(update: () => void) {
-  const isStill = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+import { prefersReducedMotion } from './motion.util'
 
-  if (!document.startViewTransition || isStill) {
+export function withViewTransition(update: () => void) {
+  if (!document.startViewTransition || prefersReducedMotion()) {
     update()
     return
   }

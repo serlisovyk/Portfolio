@@ -2,6 +2,7 @@ import { useTranslations } from 'next-intl'
 import { FiX } from 'react-icons/fi'
 import ArrowButton from '../arrow-button'
 import ProjectPicture from '../project-picture'
+import Recording from '../recording'
 import { PICTURE_SIZES } from '../../constants'
 import type { LightboxProps } from '../../types'
 import { closeByBackdrop, turnByKey } from '../../utils'
@@ -44,6 +45,8 @@ export default function Lightbox({
                 sizes={PICTURE_SIZES.viewer}
               />
             </div>
+
+            {slide.video && <Recording key={slide.video} src={slide.video} />}
           </div>
 
           <p aria-live="polite" className="px-4 text-center">

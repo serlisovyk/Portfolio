@@ -17,7 +17,7 @@ Where things are. How to write them: `ai/rules/`. Why they are so: `ai/decisions
 | `.lintstagedrc.json` | What the hook runs on which files                           |
 | `.prettierrc`        | Formatting                                                  |
 | `.env.sample`        | The required environment variables                          |
-| `public/`            | Photo, CV, logos of companies, project pictures, `llms.txt` |
+| `public/`            | Photo, CV, logos of firms, pictures, recordings, `llms.txt` |
 
 ## `src`
 

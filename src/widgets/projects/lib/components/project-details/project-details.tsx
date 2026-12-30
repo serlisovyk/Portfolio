@@ -4,7 +4,7 @@ import ProjectActions from '../project-actions'
 import ProjectGallery from '../project-gallery'
 import ProjectSection from '../project-section'
 import type { ProjectProps } from '../../types'
-import { getPictures } from '../../utils'
+import { getPictures, getSlide } from '../../utils'
 
 export default async function ProjectDetails({ project }: ProjectProps) {
   const { id, name, sections, tags, demo, repository } = project
@@ -18,7 +18,12 @@ export default async function ProjectDetails({ project }: ProjectProps) {
 
   const captions: string[] = t.raw(`${id}.pictures`)
 
-  const slides = getPictures(project, captions)
+  const recording = {
+    ...getSlide(project, t(`${id}.recording`)),
+    video: `/pet-projects/${id}/recording.mp4`,
+  }
+
+  const slides = [recording, ...getPictures(project, captions)]
 
   return (
     <div className="grid items-start gap-8 lg:grid-cols-5 lg:gap-16">
