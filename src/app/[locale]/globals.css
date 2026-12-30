@@ -1,4 +1,4 @@
-@import 'tailwindcss';
+@import 'tailwindcss' source('../..');
 
 :root {
   --bg: #f5f3ef;
@@ -12,12 +12,11 @@
   --brand: #ff4f00;
   --primary: #d64200;
   --accent: #ba3900;
-  --header-height: 4.375rem;
   --theme-transition-duration: 0.3s;
   --theme-transition-easing: ease;
 
   @variant lg {
-    --header-height: 5rem;
+    --spacing-header: 5rem;
   }
 }
 
@@ -55,6 +54,7 @@ html.dark {
   --text-lead: clamp(1.125rem, 1.25vw, 1.3125rem);
   --text-subtitle: clamp(1.1875rem, 1.4vw, 1.4375rem);
 
+  --spacing-header: 4.375rem;
   --spacing-heading: clamp(2.25rem, 4vw, 4rem);
 
   --leading-heading: 1.03;
@@ -76,7 +76,7 @@ html.dark {
 
 @layer base {
   html {
-    scroll-padding-top: calc(var(--header-height) + 1.25rem);
+    scroll-padding-top: calc(var(--spacing-header) + 1.25rem);
   }
 
   body {
