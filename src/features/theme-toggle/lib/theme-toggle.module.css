@@ -2,8 +2,7 @@
   position: absolute;
   transition:
     opacity var(--theme-transition-duration) var(--theme-transition-easing),
-    transform var(--theme-transition-duration) var(--theme-transition-easing),
-    color var(--theme-transition-duration) var(--theme-transition-easing);
+    transform var(--theme-transition-duration) var(--theme-transition-easing);
 }
 
 :global(html:not(.dark)) .sun {

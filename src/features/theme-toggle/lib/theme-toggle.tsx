@@ -4,6 +4,7 @@ import { useTranslations } from 'next-intl'
 import { useTheme } from 'next-themes'
 import { FiSun as Sun, FiMoon as Moon } from 'react-icons/fi'
 import { THEME_DARK, THEME_LIGHT } from '@/shared/theme'
+import Button from '@/shared/ui/button'
 import { cn } from '@/shared/utils'
 import styles from './theme-toggle.module.css'
 
@@ -21,26 +22,18 @@ export default function ThemeToggle() {
   const toggleTheme = () => setTheme(nextTheme)
 
   return (
-    <button
-      type="button"
+    <Button
+      variant="outline"
+      size="icon"
       onClick={toggleTheme}
       aria-label={`${t('toggle-theme')}: ${currentTheme}`}
       aria-pressed={isDarkTheme}
       data-theme={currentTheme}
       data-next-theme={nextTheme}
       title={`${t('toggle-theme')}: ${currentTheme}`}
-      className="group border-outline bg-surface text-foreground hover:border-accent theme-transition inline-flex h-12 w-12 cursor-pointer items-center justify-center rounded-full border"
     >
-      <Sun
-        size={24}
-        aria-hidden
-        className={cn(styles.icon, styles.sun, 'text-accent')}
-      />
-      <Moon
-        size={24}
-        aria-hidden
-        className={cn(styles.icon, styles.moon, 'text-accent')}
-      />
-    </button>
+      <Sun size={24} aria-hidden className={cn(styles.icon, styles.sun)} />
+      <Moon size={24} aria-hidden className={cn(styles.icon, styles.moon)} />
+    </Button>
   )
 }

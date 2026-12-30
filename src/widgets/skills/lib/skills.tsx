@@ -39,11 +39,9 @@ export default function Skills() {
 
       {hasMore && (
         <div className="flex justify-center">
-          <Button
-            text={isExpanded ? t('show-less') : t('show-more')}
-            onClick={toggleExpand}
-            AriaExpanded={isExpanded}
-          />
+          <Button onClick={toggleExpand} aria-expanded={isExpanded}>
+            {isExpanded ? t('show-less') : t('show-more')}
+          </Button>
         </div>
       )}
     </section>

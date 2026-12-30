@@ -1,13 +1,17 @@
-export interface ButtonProps {
-  text: string
+import type { ComponentProps } from 'react'
+import type { BUTTON_SIZES, BUTTON_VARIANTS } from '../constants'
+
+export type ButtonVariant = keyof typeof BUTTON_VARIANTS
+
+export type ButtonSize = keyof typeof BUTTON_SIZES
+
+export interface ButtonProps extends ComponentProps<'button'> {
   variant?: ButtonVariant
-  type?: ButtonType
-  href?: string
-  onClick?: () => void
-  AriaExpanded?: boolean
-  className?: string
+  size?: ButtonSize
 }
 
-type ButtonVariant = 'primary'
-
-type ButtonType = 'button' | 'submit'
+export interface ButtonLinkProps extends ComponentProps<'a'> {
+  href: string
+  variant?: ButtonVariant
+  size?: ButtonSize
+}

@@ -4,7 +4,7 @@ import { HiOutlineMapPin } from 'react-icons/hi2'
 import Socials from '@/features/socials'
 import HeadingTag from '@/shared/ui/heading-tag'
 import TextType from '@/shared/ui/text-type'
-import Button from '@/shared/ui/button'
+import { ButtonLink } from '@/shared/ui/button'
 import { RESUME_LINK } from '@/shared/constants'
 import { INTRO_TYPING_TEXTS } from './constants'
 
@@ -38,7 +38,7 @@ export default function Intro() {
             </div>
           </div>
           <div className="flex flex-col gap-4 sm:flex-row">
-            <Button text={t('my-resume')} href={RESUME_LINK} />
+            <ButtonLink href={RESUME_LINK}>{t('my-resume')}</ButtonLink>
           </div>
         </div>
         <div>
