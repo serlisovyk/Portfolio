@@ -3,7 +3,6 @@ import { FiArrowUp, FiCode } from 'react-icons/fi'
 import Socials from '@/features/socials'
 import { ExternalLink } from '@/shared/ui'
 import { REPOSITORY_LINK } from '@/shared/constants'
-import CurrentYear from './components/current-year'
 
 export default async function Footer() {
   const t = await getTranslations('footer')
@@ -12,8 +11,7 @@ export default async function Footer() {
     <footer className="bg-surface text-muted">
       <div className="border-outline page-container flex flex-wrap items-center justify-between gap-x-8 gap-y-5 border-t py-7">
         <p className="text-balance">
-          {t('name')} · {t('location')} ·{' '}
-          <CurrentYear buildYear={new Date().getFullYear()} />
+          {t('name')} · {t('location')} · {new Date().getFullYear()}
         </p>
 
         <div className="flex flex-wrap items-center gap-x-8 gap-y-3 max-sm:w-full">
