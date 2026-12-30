@@ -26,7 +26,7 @@ There is no `entities` layer:
 
 ## A module
 
-- `index.ts` exports what others may use; the rest lies in `lib/`.
+- `index.tsx` exports what others may use; the rest lies in `lib/`.
 - `lib/` holds the main component and, when they exist, `components/`, `constants/`,
   `types/`, `hooks/`. A small primitive in `shared/ui` may do without `lib/`.
 - A helper, type or constant starts next to its only user. It moves to `shared` when a

@@ -15,6 +15,7 @@
   ESLint checks both.
 - The `index` of a module names its exports. `export *` is fine in the inner `index`
   files that collect constants or types.
+- An `index` that exports a component is `index.tsx`, any other one is `index.ts`.
 - String constants are `as const` objects or arrays, not enums.
 
 ## Names
