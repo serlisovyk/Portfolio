@@ -30,7 +30,7 @@ Where things are. How to write them: `ai/rules/`. Why they are so: `ai/decisions
 | `app/icon.svg` and others         | Icon of the tab and of the home screen             |
 | `app/sitemap.ts`, `app/robots.ts` | `/sitemap.xml` and `/robots.txt`                   |
 | `widgets/header`                  | Menu, language and theme switches                  |
-| `widgets/intro`                   | The first screen: name, typed roles, photo         |
+| `widgets/intro`                   | The first screen: name, role, Kyiv time, photo     |
 | `widgets/skills`                  | Technologies                                       |
 | `widgets/experience`              | Jobs                                               |
 | `widgets/projects`                | Pet projects; their list is in its constants       |

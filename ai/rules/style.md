@@ -64,6 +64,6 @@
   `next-intl/server`, a client one with `useTranslations()`. So the call shows where it runs.
 - Texts live in `src/shared/i18n/messages`, with the same keys in every file. Only what is
   the same in every language stays in constants: names of projects and technologies, the
-  typed roles, the facts of a job.
+  role on the first screen, the facts of a job.
 
 Formatting belongs to Prettier (`.prettierrc`).

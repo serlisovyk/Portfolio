@@ -6,7 +6,7 @@ The same facts (name, role, projects, address of the site) are told in several p
 change of one goes to all of them:
 
 - texts in the three message files;
-- the typed roles in `widgets/intro`, jobs in `widgets/experience`, projects in
+- the role in `widgets/intro`, jobs in `widgets/experience`, projects in
   `widgets/projects`: they are constants;
 - metadata and JSON-LD in `src/shared/constants/seo.constants.ts`;
 - `public/llms.txt`, which is written by hand;
