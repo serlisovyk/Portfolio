@@ -56,11 +56,11 @@ animations made with GSAP (they leave with their sections).
 2. Components: old tokens, own focus rings and `scroll-mt-*` are replaced; the four old sections
    take `page-container` and `section-spacing`.
 3. Docs: a decision «the new design ships as a whole», `ai/rules/git.md`, `ai/rules/style.md`,
-   `ai/skills/merge.md`, `ai/map.md`, the limit of fonts if it changes.
+   `ai/skills/merge.md`, `ai/map.md`. The limits follow the new sizes: CSS 8 kB, fonts 158 kB.
 
 ## Check
 
-- The checks of `AGENTS.md` pass, the pages stay static, fonts are within 230 kB.
+- The checks of `AGENTS.md` pass, the pages stay static, sizes are within the limits.
 - No old token or violet color is left in `src`.
 - Contrast is measured in the browser: text, soft and muted text, white on `primary`, `accent`.
 - 360, 768 and 1440 px, both themes, three languages (ґ, є, і, ї in Onest), focus from the

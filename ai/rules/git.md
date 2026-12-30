@@ -20,6 +20,17 @@
   branch anyway, note the tip of the parent before the parent is rewritten, then move only
   the own commits: `git rebase --onto <parent> <old tip of the parent>`.
 
+### The new design
+
+Until the new design is online, its tasks live in the branch `redesign`:
+[why](../decisions/2026-12-30-redesign-branch.md).
+
+- A task of the milestones 4 to 7 starts from `redesign` and is merged into it. In every
+  command of `ai/` read `redesign` instead of `main`.
+- When `main` moves on, `redesign` is rebased on it. No task branch is open at that moment.
+- A push of `redesign` builds a preview on Vercel, not the site, and needs the author's yes.
+  Look at the change there. After a rebase it is pushed with `--force-with-lease`.
+
 ## Commits
 
 - Conventional Commits in English, without a scope: `feat:`, `fix:`, `refactor:`,
@@ -44,7 +55,7 @@ git commit --fixup=<commit>
 git -c sequence.editor=: rebase --autosquash main
 ```
 
-Only a task branch is rewritten, never `main`.
+Only a task branch is rewritten, never `main`; `redesign` only by a rebase on `main`.
 
 ## `main`
 

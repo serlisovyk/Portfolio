@@ -14,7 +14,8 @@ handing over: `ai/rules/definition-of-done.md`.
 ## 2. Branch
 
 `git fetch` first: a local `main` that is behind `origin/main` is fast-forwarded. The branch
-starts from it and is named `my-<n>-<slug>`. Then move the task to `In Progress`.
+starts from it and is named `my-<n>-<slug>`. A task of the new design starts from `redesign`
+(`ai/rules/git.md`). Then move the task to `In Progress`.
 
 ## 3. Get oriented
 

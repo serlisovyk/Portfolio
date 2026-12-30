@@ -29,6 +29,6 @@ change of one goes to all of them:
 - Focus stays visible, and everything works from the keyboard.
 - What changes the address or moves to a section is a link, not a button. The language
   switcher is the one exception: it replaces the page in place.
-- A section reached by a hash link has `scroll-margin-top`, so the sticky header does not
-  cover its heading.
+- `scroll-padding-top` in `globals.css` keeps the sticky header off the heading of a section
+  reached by a hash link. Sections set nothing of their own.
 - Pictures go through `next/image` with their real size, so the page does not jump.

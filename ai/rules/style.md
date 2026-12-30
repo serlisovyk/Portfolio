@@ -22,6 +22,14 @@
   of them, such as keyframes.
 - Colors come from the tokens of `globals.css` (`bg-surface`, `text-foreground`), so both
   themes work. No hex values in components.
+- Orange has three tokens: `primary` is a fill under white text, `accent` is for text and
+  icons, `brand` only for lines and dots, its contrast is too low for text.
+- A section is `page-container section-spacing`. The large sizes are `text-hero`, `text-title`
+  and `text-lead`.
+- A heading is `HeadingTag`, the title of a section `SectionHeading`. They share the weight,
+  the spacing and the line height.
+- The focus outline is one for the whole page, in `globals.css`. A component does not remove or
+  redraw it.
 - `cn` joins conditional classes and resolves conflicts.
 - A transition names its element and property. No global transitions: they flash when the
   theme or the language changes.

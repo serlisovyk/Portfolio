@@ -5,7 +5,8 @@ description: Bring an approved task branch of this portfolio into main locally. 
 
 # Merge a branch
 
-Only after the author's explicit yes to this branch. One branch at a time.
+Only after the author's explicit yes to this branch. One branch at a time. A task of the new
+design goes into `redesign`: read it instead of `main` in every step (`ai/rules/git.md`).
 
 ## 1. Look first
 
