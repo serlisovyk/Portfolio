@@ -1,7 +1,7 @@
 export const INTRO_TYPING_TEXTS = [
-  'Front-end Developer.',
+  'Fullstack Developer.',
+  'Frontend Developer.',
   'React Developer.',
-  'Javascript Developer.',
-  'Full-stack Developer.',
+  'JavaScript Developer.',
   'Web Developer.',
 ]

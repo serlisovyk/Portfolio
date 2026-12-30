@@ -1,8 +1,8 @@
 # Serhii Lisovyk Portfolio
 
-> Personal portfolio of Serhii Lisovyk, a frontend developer focused on Next.js, React, TypeScript, product UI, performance, and maintainable interface architecture.
+> Personal portfolio of Serhii Lisovyk, a fullstack developer working commercially since 2024, focused on Next.js, React and TypeScript, with Node.js, NestJS and PostgreSQL on the server in personal projects.
 
-This site presents Serhii Lisovyk's frontend skills, commercial experience, selected projects, contact links, and multilingual portfolio pages. The canonical public site is `https://www.serlisovyk.dev`.
+This site presents Serhii Lisovyk's skills, commercial experience, selected projects, contact links, and multilingual portfolio pages. The canonical public site is `https://www.serlisovyk.dev`.
 
 ## Primary Pages
 

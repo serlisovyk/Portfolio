@@ -11,21 +11,21 @@ import {
 
 export const metaByLocale: MetaByLocale = {
   ru: {
-    title: 'Сергей Лесовик — Frontend разработчик',
+    title: 'Сергей Лесовик — Fullstack-разработчик',
     description:
-      'Фронтенд-разработчик с более чем годом опыта. Создаю быстрые и понятные интерфейсы на Next.js, React и TypeScript.',
+      'Fullstack-разработчик, в коммерческой разработке с 2024 года. Создаю быстрые и понятные сайты на Next.js, React и TypeScript.',
     siteName: 'Сергей Лесовик — Портфолио',
   },
   uk: {
-    title: 'Сергій Лісовик — Frontend розробник',
+    title: 'Сергій Лісовик — Fullstack-розробник',
     description:
-      'Фронтенд-розробник із понад роком досвіду. Створюю швидкі та зрозумілі інтерфейси на Next.js, React та TypeScript.',
-    siteName: 'Сергій Лесовик — Портфоліо',
+      'Fullstack-розробник, у комерційній розробці з 2024 року. Створюю швидкі та зрозумілі сайти на Next.js, React і TypeScript.',
+    siteName: 'Сергій Лісовик — Портфоліо',
   },
   en: {
-    title: 'Serhii Lisovyk — Frontend Developer',
+    title: 'Serhii Lisovyk — Fullstack Developer',
     description:
-      'Frontend developer with 1+ year of experience. I build fast and clear interfaces with Next.js, React and TypeScript.',
+      'Fullstack developer, working commercially since 2024. I build fast and clear websites with Next.js, React and TypeScript.',
     siteName: 'Serhii Lisovyk — Portfolio',
   },
 }
@@ -34,8 +34,8 @@ export const personJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: 'Serhii Lisovyk',
-  alternateName: ['Сергей Лесовик', 'Сергій Лесовик'],
-  jobTitle: 'Frontend Developer',
+  alternateName: ['Сергей Лесовик', 'Сергій Лісовик'],
+  jobTitle: 'Fullstack Developer',
   url: SITE_URL_ENV,
   image: `${SITE_URL_ENV}/profile.jpg`,
   email: EMAIL_ADDRESS,
@@ -46,10 +46,14 @@ export const personJsonLd = {
     addressCountry: 'UA',
   },
   knowsAbout: [
+    'Fullstack Development',
     'Frontend Development',
     'React',
     'Next.js',
     'TypeScript',
+    'Node.js',
+    'NestJS',
+    'PostgreSQL',
     'Web Performance',
   ],
   knowsLanguage: ['uk', 'ru', 'en'],
@@ -58,7 +62,7 @@ export const personJsonLd = {
 export const websiteJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
-  name: 'Serhii Lisovyk — Frontend Developer',
+  name: 'Serhii Lisovyk — Fullstack Developer',
   url: SITE_URL_ENV,
   creator: {
     '@type': 'Person',

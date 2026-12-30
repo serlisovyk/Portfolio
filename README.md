@@ -2,9 +2,9 @@
 
 🧑‍💻 Personal portfolio website for Serhii Lisovyk.
 
-This frontend portfolio presents skills, commercial experience, selected pet
-projects, and contact links through a compact multilingual Next.js application.
-The project is intentionally small, but structured with Feature-Sliced Design
+The portfolio of a fullstack developer: it presents skills, commercial experience,
+selected pet projects, and contact links through a compact multilingual Next.js
+application. The project is intentionally small, but structured with Feature-Sliced Design
 layers: App Router routes, widgets, features, shared UI, providers, i18n, theme,
 configuration, and SEO helpers.
 

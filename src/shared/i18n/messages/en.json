@@ -6,7 +6,7 @@
     "language-switcher": "Language switcher",
     "toggle-theme": "Theme toggle",
     "greeting": "Hello I’m Serhii Lisovyk,",
-    "intro-topic": "I’m a frontend developer with over a year of hands-on experience. I build interfaces with Next.js, React and TypeScript and enjoy designing clear interface architecture and UX. I want users to quickly find the information they need and complete their tasks while the site stays lightweight, fast and easy to use on any device.",
+    "intro-topic": "Fullstack developer, working commercially since 2024. I enjoy frontend with React and Next.js the most. In my own projects I also write the server and set up the deployment.",
     "address": "Dnipro / Ukraine",
     "profile-photo": "My profile photo",
     "my": "My",
@@ -14,7 +14,7 @@
     "show-more": "Show more",
     "show-less": "Show less",
     "my-resume": "My resume",
-    "experience-symfio": "I work as a Frontend Developer at a company that builds websites for car dealerships across different brands and markets. I help develop the vehicle catalog and product pages, parameter filters (make/model/year/mileage/price) and lead forms, and I contribute to our UI system based on Ant Design and Styled Components. I take part in CRM integrations, connect inventory and price feeds, improve Core Web Vitals (image optimisation, lazy loading, SSR/ISR). I closely collaborate with the backend via REST APIs: agreeing on data formats, composing requests with filters and pagination, and handling responses and loading/error states.",
+    "experience-symfio": "I build websites where people choose a car and send a request to a dealer. I develop the shared components and the form builder these sites are made of. I work on the catalog with filters and car comparison, connect forms to the sites, and look after accessibility and speed. For the form builder I set up a workflow for AI agents: they take a task from the ticket to the merge request, but push code only after my approval.",
     "pet": "Pet",
     "swoosh-text": "A complete online sneaker shop: a catalog with filters, a cart, payments, emails and a Telegram bot that reports new orders. The shop, the admin panel and the API live in one repository.",
     "swoosh-image-alt": "Home page of the Swoosh shop with a choice of sneaker color",
@@ -23,6 +23,6 @@
     "2048-text": "The classic puzzle in plain JavaScript: three board sizes, light and dark themes, statistics and a saved best score.",
     "2048-image-alt": "The 2048 game in the dark theme",
     "name-surname": "Serhii Lisovyk",
-    "about-text": "I’m a frontend developer who enjoys working at the intersection of design and engineering. I like shaping interfaces so they feel clear to users while the implementation stays maintainable for the team. Clean architecture, predictable UX and attention to detail matter to me — from button states to how complex forms and filters behave. I feel comfortable both building product features and improving existing projects: performance optimisations, refactoring, introducing new components and integrating with backend services via REST APIs. I value good communication with the team, aligning on API contracts and shipping features to production together. I keep investing in my frontend skills through courses, practice and learning from others. I also have certificates and recommendations from colleagues and managers — you can find more details in my LinkedIn profile."
+    "about-text": "I live in Dnipro. I started from scratch; now I build websites at Symfio and am finishing my degree at Dnipro University of Technology. I like it when a complex interface feels simple. In the evenings I write my own projects and work out how everything runs, all the way down to the server. Certificates and recommendations from colleagues are in my LinkedIn profile."
   }
 }
