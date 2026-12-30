@@ -1,4 +1,5 @@
 import { cn } from '@/shared/utils'
+import { SEGMENTED_CONTROL_VARIANTS } from './constants'
 import type { SegmentedControlProps } from './types'
 import styles from './segmented-control.module.css'
 
@@ -7,6 +8,7 @@ export function SegmentedControl<Value extends string>({
   options,
   value,
   onChange,
+  variant = 'track',
 }: SegmentedControlProps<Value>) {
   return (
     <div
@@ -14,7 +16,8 @@ export function SegmentedControl<Value extends string>({
       aria-label={label}
       className={cn(
         styles.group,
-        'bg-surface-strong relative isolate flex w-fit max-w-full flex-wrap rounded-4xl p-1',
+        'relative isolate flex w-fit max-w-full flex-wrap',
+        SEGMENTED_CONTROL_VARIANTS[variant].group,
       )}
     >
       {options.map((option) => (
@@ -25,7 +28,8 @@ export function SegmentedControl<Value extends string>({
           onClick={() => onChange(option.value)}
           className={cn(
             styles.option,
-            'text-muted hover:text-foreground aria-pressed:text-foreground flex min-h-11 cursor-pointer items-center gap-2 rounded-full px-4.5 font-medium transition-colors duration-300',
+            'text-muted hover:text-foreground aria-pressed:text-foreground flex cursor-pointer items-center gap-2 rounded-full font-medium transition-colors duration-300',
+            SEGMENTED_CONTROL_VARIANTS[variant].option,
           )}
         >
           {option.icon}
