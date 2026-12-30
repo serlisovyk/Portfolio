@@ -3,7 +3,7 @@ import { cn } from '@/shared/utils'
 import type { AccordionProps } from './types'
 import styles from './accordion.module.css'
 
-export default function Accordion({ name, items, isFirstOpen }: AccordionProps) {
+export function Accordion({ name, items, isFirstOpen }: AccordionProps) {
   return (
     <div>
       {items.map(({ title, content }, index) => (

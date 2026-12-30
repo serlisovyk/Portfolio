@@ -1,1 +1,1 @@
-export { default } from './accordion'
+export { Accordion } from './accordion'

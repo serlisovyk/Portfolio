@@ -2,7 +2,7 @@ import { cn } from '@/shared/utils'
 import { BUTTON_BASE, BUTTON_SIZES, BUTTON_VARIANTS } from './constants'
 import type { ButtonProps } from './types'
 
-export default function Button({
+export function Button({
   variant = 'primary',
   size = 'md',
   className,

@@ -2,7 +2,7 @@ import { cn } from '@/shared/utils'
 import type { SegmentedControlProps } from './types'
 import styles from './segmented-control.module.css'
 
-export default function SegmentedControl<Value extends string>({
+export function SegmentedControl<Value extends string>({
   label,
   options,
   value,

@@ -1,7 +1,7 @@
 import { cn } from '@/shared/utils'
 import type { TagsProps } from './types'
 
-export default function Tags({ items, className }: TagsProps) {
+export function Tags({ items, className }: TagsProps) {
   return (
     <ul role="list" className={cn('flex flex-wrap gap-2', className)}>
       {items.map((item) => (

@@ -1,8 +1,7 @@
 'use client'
 
 import { useTranslations } from 'next-intl'
-import Button from '@/shared/ui/button'
-import SectionHeading from '@/shared/ui/section-heading'
+import { Button, SectionHeading } from '@/shared/ui'
 import { useSkillsAnimation } from './hooks'
 import { PREVIEW_COUNT, SKILLS_ITEMS } from './constants'
 

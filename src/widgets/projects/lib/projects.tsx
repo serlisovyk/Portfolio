@@ -1,5 +1,5 @@
 import { useTranslations } from 'next-intl'
-import SectionHeading from '@/shared/ui/section-heading'
+import { SectionHeading } from '@/shared/ui'
 import ProjectCard from './components/projects-card'
 import { PROJECTS } from './constants'
 

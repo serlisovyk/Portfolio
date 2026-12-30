@@ -1,10 +1,7 @@
-import HeadingTag from '@/shared/ui/heading-tag'
+import { HeadingTag } from '../heading-tag'
 import type { SectionHeadingProps } from './types'
 
-export default function SectionHeading({
-  children,
-  description,
-}: SectionHeadingProps) {
+export function SectionHeading({ children, description }: SectionHeadingProps) {
   return (
     <div className="mb-heading">
       <HeadingTag as="h2" className="text-title">

@@ -1,9 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { useTranslations } from 'next-intl'
-import Tags from '@/shared/ui/tags'
-import HeadingTag from '@/shared/ui/heading-tag'
-import SectionHeading from '@/shared/ui/section-heading'
+import { HeadingTag, SectionHeading, Tags } from '@/shared/ui'
 import { EXPERIENCE_ITEMS } from './constants'
 
 export default function Experience() {

@@ -1,7 +1,6 @@
 import Image from 'next/image'
 import { useTranslations } from 'next-intl'
-import HeadingTag from '@/shared/ui/heading-tag'
-import Tags from '@/shared/ui/tags'
+import { HeadingTag, Tags } from '@/shared/ui'
 import ProjectActions from '../project-actions'
 import { ProjectCardProps } from '../../types'
 

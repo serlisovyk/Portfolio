@@ -1,4 +1,4 @@
-import { ButtonLink } from '@/shared/ui/button'
+import { ButtonLink } from '@/shared/ui'
 import { SOCIAL_ITEMS } from './constants'
 
 export default function Socials() {

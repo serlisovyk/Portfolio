@@ -1,11 +1,7 @@
 import { cn } from '@/shared/utils'
 import type { HeadingTagProps } from './types'
 
-export default function HeadingTag({
-  as: Tag,
-  children,
-  className,
-}: HeadingTagProps) {
+export function HeadingTag({ as: Tag, children, className }: HeadingTagProps) {
   return (
     <Tag
       className={cn(

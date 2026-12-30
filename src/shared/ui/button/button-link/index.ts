@@ -1,1 +1,1 @@
-export { default } from './button-link'
+export { ButtonLink } from './button-link'

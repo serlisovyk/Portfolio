@@ -4,7 +4,7 @@ import { useTranslations } from 'next-intl'
 import { useTheme } from 'next-themes'
 import { FiSun as Sun, FiMoon as Moon } from 'react-icons/fi'
 import { THEME_DARK, THEME_LIGHT } from '@/shared/theme'
-import Button from '@/shared/ui/button'
+import { Button } from '@/shared/ui'
 import { cn } from '@/shared/utils'
 import styles from './theme-toggle.module.css'
 

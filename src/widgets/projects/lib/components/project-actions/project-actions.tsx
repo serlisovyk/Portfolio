@@ -1,4 +1,4 @@
-import { ButtonLink } from '@/shared/ui/button'
+import { ButtonLink } from '@/shared/ui'
 import { ProjectActionsProps } from '../../types'
 
 export default function ProjectActions({ demo, repository }: ProjectActionsProps) {

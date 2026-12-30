@@ -3,7 +3,7 @@ import { Onest } from 'next/font/google'
 import { setRequestLocale } from 'next-intl/server'
 import { getCurrentLocale, routing } from '@/shared/i18n'
 import Providers from '@/shared/providers'
-import JsonLd from '@/shared/ui/json-ld'
+import { JsonLd } from '@/shared/ui'
 import { SITE_URL_ENV } from '@/shared/config'
 import {
   getLanguageAlternates,

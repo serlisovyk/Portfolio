@@ -1,17 +1,19 @@
 import { cn } from '@/shared/utils'
+import { ExternalLink } from '../../external-link'
 import { BUTTON_BASE, BUTTON_SIZES, BUTTON_VARIANTS } from '../constants'
 import type { ButtonLinkProps } from '../types'
+import { isSameTabLink } from '../utils'
 
-export default function ButtonLink({
+export function ButtonLink({
   variant = 'primary',
   size = 'md',
   className,
   ...linkProps
 }: ButtonLinkProps) {
+  const Tag = isSameTabLink(linkProps.href) ? 'a' : ExternalLink
+
   return (
-    <a
-      target="_blank"
-      rel="noopener noreferrer"
+    <Tag
       {...linkProps}
       className={cn(
         BUTTON_BASE,

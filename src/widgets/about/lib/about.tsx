@@ -1,12 +1,11 @@
 import Image from 'next/image'
-import { useTranslations } from 'next-intl'
+import { getTranslations } from 'next-intl/server'
 import Socials from '@/features/socials'
-import { ButtonLink } from '@/shared/ui/button'
-import SectionHeading from '@/shared/ui/section-heading'
+import { ButtonLink, SectionHeading } from '@/shared/ui'
 import { RESUME_LINK } from '@/shared/constants'
 
-export default function About() {
-  const t = useTranslations('common')
+export default async function About() {
+  const t = await getTranslations('common')
 
   return (
     <section id="about" className="section-spacing page-container">

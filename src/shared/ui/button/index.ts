@@ -1,2 +1,2 @@
-export { default } from './button'
-export { default as ButtonLink } from './button-link'
+export { Button } from './button'
+export { ButtonLink } from './button-link'

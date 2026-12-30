@@ -1,6 +1,6 @@
-import { JsonLdProps } from './types'
+import type { JsonLdProps } from './types'
 
-export default function JsonLd({ data }: JsonLdProps) {
+export function JsonLd({ data }: JsonLdProps) {
   return (
     <script
       type="application/ld+json"

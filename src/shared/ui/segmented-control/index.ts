@@ -1,1 +1,1 @@
-export { default } from './segmented-control'
+export { SegmentedControl } from './segmented-control'

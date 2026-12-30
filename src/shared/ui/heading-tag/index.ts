@@ -1,1 +1,1 @@
-export { default } from './heading-tag'
+export { HeadingTag } from './heading-tag'
