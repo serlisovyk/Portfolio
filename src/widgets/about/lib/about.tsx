@@ -1,37 +1,25 @@
-import Image from 'next/image'
 import { getTranslations } from 'next-intl/server'
 import Socials from '@/features/socials'
-import { ButtonLink, SectionHeading } from '@/shared/ui'
-import { RESUME_LINK } from '@/shared/constants'
+import { SectionHeading } from '@/shared/ui'
+import CitySkyline from './components/city-skyline'
 
 export default async function About() {
-  const t = await getTranslations('common')
+  const t = await getTranslations('about')
 
   return (
-    <section id="about" className="section-spacing page-container">
-      <SectionHeading>{t('about')}</SectionHeading>
+    <section id="about" className="section-spacing pb-0">
+      <div className="page-container">
+        <SectionHeading>{t('title')}</SectionHeading>
 
-      <div className="flex flex-col items-center justify-center gap-10 lg:flex-row lg:items-start lg:gap-12 xl:gap-16">
-        <div className="order-2 flex max-w-3xl flex-col items-center lg:order-1 lg:max-w-[720px] lg:items-start">
-          <p className="text-muted mb-5 text-center text-lg md:text-xl lg:text-left">
-            {t('about-text')}
-          </p>
-          <Socials />
-          <ButtonLink href={RESUME_LINK} className="mt-5">
-            {t('my-resume')}
-          </ButtonLink>
+        <div className="text-subtitle max-w-xl space-y-6 text-pretty">
+          <p>{t('story')}</p>
+          <p>{t('interests')}</p>
         </div>
 
-        <Image
-          src="/profile.jpg"
-          alt=""
-          width={500}
-          height={500}
-          sizes="(max-width: 640px) calc(100vw - 2rem), 500px"
-          aria-hidden
-          className="order-1 h-auto w-full max-w-[500px] shrink-0 rounded-full lg:order-2"
-        />
+        <Socials className="mt-8" />
       </div>
+
+      <CitySkyline />
     </section>
   )
 }

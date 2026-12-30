@@ -1,10 +1,7 @@
 {
   "common": {
-    "about": "About",
     "language-switcher": "Language switcher",
-    "toggle-theme": "Theme toggle",
-    "my-resume": "My resume",
-    "about-text": "I live in Dnipro. I started from scratch; now I build websites at Symfio and am finishing my degree at Dnipro University of Technology. I like it when a complex interface feels simple. In the evenings I write my own projects and work out how everything runs, all the way down to the server. Certificates and recommendations from colleagues are in my LinkedIn profile."
+    "toggle-theme": "Theme toggle"
   },
   "header": {
     "navigation": "Main menu",
@@ -177,6 +174,12 @@
     "this-site": "This site",
     "show-all": "Show all ({count})",
     "show-less": "Show less"
+  },
+  "about": {
+    "title": "About me",
+    "story": "I live in Dnipro. I started from scratch; now I build websites at Symfio and am finishing my degree at Dnipro University of Technology.",
+    "interests": "I like it when a complex interface feels simple. In the evenings I write my own projects and work out how everything runs, all the way down to the server.",
+    "skyline-label": "The skyline of Dnipro in one line"
   },
   "contacts": {
     "title": "Got an idea?\nWrite to me",

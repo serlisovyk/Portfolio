@@ -34,7 +34,7 @@ Where things are. How to write them: `ai/rules/`. Why they are so: `ai/decisions
 | `widgets/stack`                   | Technologies and where each was used               |
 | `widgets/experience`              | Jobs                                               |
 | `widgets/projects`                | Pet projects; their list is in its constants       |
-| `widgets/about`                   | About the author, with links to profiles           |
+| `widgets/about`                   | About the author, profiles, the skyline of Dnipro  |
 | `widgets/contacts`                | The invitation to write: Telegram and email        |
 | `widgets/footer`                  | Name, city, year, links, the way back to the top   |
 | `features/language-switcher`      | Switch between the three languages                 |
