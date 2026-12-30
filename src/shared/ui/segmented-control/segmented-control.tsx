@@ -9,6 +9,7 @@ export function SegmentedControl<Value extends string>({
   value,
   onChange,
   variant = 'track',
+  className,
 }: SegmentedControlProps<Value>) {
   return (
     <div
@@ -18,6 +19,7 @@ export function SegmentedControl<Value extends string>({
         styles.group,
         'relative isolate flex w-fit max-w-full flex-wrap',
         SEGMENTED_CONTROL_VARIANTS[variant].group,
+        className,
       )}
     >
       {options.map((option) => (

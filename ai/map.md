@@ -32,6 +32,7 @@ Where things are. How to write them: `ai/rules/`. Why they are so: `ai/decisions
 | `widgets/header`                  | Menu, language and theme switches                  |
 | `widgets/intro`                   | The first screen: name, role, Kyiv time, photo     |
 | `widgets/skills`                  | Technologies                                       |
+| `widgets/stack`                   | Technologies and where each was used               |
 | `widgets/experience`              | Jobs                                               |
 | `widgets/projects`                | Pet projects; their list is in its constants       |
 | `widgets/about`                   | About the author, with links to profiles           |

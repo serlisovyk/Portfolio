@@ -1,7 +1,7 @@
 import { setRequestLocale } from 'next-intl/server'
 import Header from '@/widgets/header'
 import Intro from '@/widgets/intro'
-import Skills from '@/widgets/skills'
+import Stack from '@/widgets/stack'
 import Experience from '@/widgets/experience'
 import Projects from '@/widgets/projects'
 import About from '@/widgets/about'
@@ -22,7 +22,7 @@ export default async function Home({ params }: LocalePageProps) {
         <Intro />
         <Experience />
         <Projects />
-        <Skills />
+        <Stack />
         <About />
         <Contacts />
       </main>

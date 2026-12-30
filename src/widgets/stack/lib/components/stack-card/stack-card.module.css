@@ -1,0 +1,13 @@
+@supports (anchor-name: --stack-chip) {
+  .chosen {
+    anchor-name: --stack-chip;
+  }
+
+  .card {
+    position-anchor: --stack-chip;
+    position-area: top;
+    position-try-fallbacks: flip-block;
+    inset: auto;
+    margin: 0 0.5rem 0.75rem;
+  }
+}

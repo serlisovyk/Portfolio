@@ -9,6 +9,7 @@ export interface SegmentedControlProps<Value extends string> {
   value: Value
   onChange: (value: Value) => void
   variant?: SegmentedControlVariant
+  className?: string
 }
 
 export interface SegmentedControlOption<Value extends string> {

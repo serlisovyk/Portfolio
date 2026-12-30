@@ -170,6 +170,18 @@
       "architecture": "Modular CSS and JavaScript, built with Webpack. Works on a phone and a computer."
     }
   },
+  "stack": {
+    "title": "Stack",
+    "description": "Everything I work with. The large ones I use every day.",
+    "group": "Group",
+    "all": "All",
+    "tools": "Tools",
+    "hint": "Press a chip to see where it came in handy.",
+    "tried": "Tried in study tasks",
+    "this-site": "This site",
+    "show-all": "Show all ({count})",
+    "show-less": "Show less"
+  },
   "contacts": {
     "title": "Got an idea?\nWrite to me",
     "text": "Discuss a project, ask a question about the code or just say hello. Telegram is the fastest way."
