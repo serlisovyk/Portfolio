@@ -5,6 +5,7 @@ import Skills from '@/widgets/skills'
 import Experience from '@/widgets/experience'
 import Projects from '@/widgets/projects'
 import About from '@/widgets/about'
+import Contacts from '@/widgets/contacts'
 import Footer from '@/widgets/footer'
 import { getCurrentLocale } from '@/shared/i18n'
 import { LocalePageProps } from '@/shared/types'
@@ -23,6 +24,7 @@ export default async function Home({ params }: LocalePageProps) {
         <Projects />
         <Skills />
         <About />
+        <Contacts />
       </main>
       <Footer />
     </div>

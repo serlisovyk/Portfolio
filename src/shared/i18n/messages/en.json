@@ -171,5 +171,9 @@
       "why": "To practice logic and animations without libraries.",
       "architecture": "Modular CSS and JavaScript, built with Webpack. Works on a phone and a computer."
     }
+  },
+  "contacts": {
+    "title": "Got an idea?\nWrite to me",
+    "text": "Discuss a project, ask a question about the code or just say hello. Telegram is the fastest way."
   }
 }
