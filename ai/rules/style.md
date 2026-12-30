@@ -9,6 +9,9 @@
   their own, and so do handlers that do not depend on its state. Markup built in a `map` with more
   than one tag is a component.
 - In a component props are destructured first, then come the hooks.
+- No type assertions (`value as Type`): annotate the variable or narrow the type with a check.
+  `as const` is fine. ESLint checks it.
+- No `return a ? b : c`: an `if` with its own `return`, then the plain `return`. ESLint checks it.
 - `import type` for imports that are only types.
 - An `interface` for the shape of an object, props included; a `type` for unions and types derived
   from a value. What adds fields to a type is an `interface` that extends it, not `Type & { … }`.

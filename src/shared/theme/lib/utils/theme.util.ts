@@ -28,7 +28,9 @@ export function applyThemeClass(theme = getCurrentThemeClass()) {
 }
 
 export function normalizeTheme(theme: string | null | undefined): Theme {
-  return theme === THEME_LIGHT || theme === THEME_DARK ? theme : DEFAULT_THEME
+  if (theme === THEME_LIGHT || theme === THEME_DARK) return theme
+
+  return DEFAULT_THEME
 }
 
 function getCurrentThemeClass(): Theme {
