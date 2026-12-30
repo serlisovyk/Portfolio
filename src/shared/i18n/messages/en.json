@@ -16,11 +16,12 @@
     "my-resume": "My resume",
     "experience-symfio": "I work as a Frontend Developer at a company that builds websites for car dealerships across different brands and markets. I help develop the vehicle catalog and product pages, parameter filters (make/model/year/mileage/price) and lead forms, and I contribute to our UI system based on Ant Design and Styled Components. I take part in CRM integrations, connect inventory and price feeds, improve Core Web Vitals (image optimisation, lazy loading, SSR/ISR). I closely collaborate with the backend via REST APIs: agreeing on data formats, composing requests with filters and pagination, and handling responses and loading/error states.",
     "pet": "Pet",
-    "quotes-text": "Full-stack PERN application for managing a collection of quotes. Users can get random quotes, browse the list, search by author, text and tags, and create, edit and delete their own entries. The project covers the full data flow: a REST API and database via ORM on the backend, and a clean UI with cards, search and loading states on the frontend.",
-    "quotes-image-alt": "Quotes project image",
-    "pizza-text": "Full-stack MERN pizza store application. Users can browse pizzas with categories and sorting, search by name, switch catalogue pages and add items to the cart while updating quantity and total price. The project showcases a complete e-commerce flow: a REST API with server-side filtering and pagination on the backend, and a TypeScript frontend powered by Redux Toolkit for global state and cart management.",
-    "pizza-image-alt": "Pizza project image",
-    "project-demo-soon": "Demo will be added soon...",
+    "swoosh-text": "A complete online sneaker shop: a catalog with filters, a cart, payments, emails and a Telegram bot that reports new orders. The shop, the admin panel and the API live in one repository.",
+    "swoosh-image-alt": "Home page of the Swoosh shop with a choice of sneaker color",
+    "yourbank-text": "A bank website built without frameworks: four pages, a dark design and careful animations. All in HTML, CSS and plain JavaScript.",
+    "yourbank-image-alt": "Home page of the YourBank website",
+    "2048-text": "The classic puzzle in plain JavaScript: three board sizes, light and dark themes, statistics and a saved best score.",
+    "2048-image-alt": "The 2048 game in the dark theme",
     "name-surname": "Serhii Lisovyk",
     "about-text": "I’m a frontend developer who enjoys working at the intersection of design and engineering. I like shaping interfaces so they feel clear to users while the implementation stays maintainable for the team. Clean architecture, predictable UX and attention to detail matter to me — from button states to how complex forms and filters behave. I feel comfortable both building product features and improving existing projects: performance optimisations, refactoring, introducing new components and integrating with backend services via REST APIs. I value good communication with the team, aligning on API contracts and shipping features to production together. I keep investing in my frontend skills through courses, practice and learning from others. I also have certificates and recommendations from colleagues and managers — you can find more details in my LinkedIn profile."
   }

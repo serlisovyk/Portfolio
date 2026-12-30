@@ -24,7 +24,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             src={imageSrc}
             alt={t(imageAlt)}
             fill
-            sizes="(min-width: 1024px) 540px, 100vw"
+            sizes="(min-width: 1024px) 340px, 100vw"
             className="object-cover"
           />
         </div>

@@ -17,7 +17,7 @@ export default function Projects() {
         {t('projects')}
       </SectionHeading>
 
-      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-8 lg:grid-cols-2">
+      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-8 lg:grid-cols-3">
         {PROJECTS.map((project) => (
           <ProjectCard key={project.id} project={project} />
         ))}

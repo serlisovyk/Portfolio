@@ -13,10 +13,12 @@ This site presents Serhii Lisovyk's frontend skills, commercial experience, sele
 
 ## Project Highlights
 
-- [Quotes demo](https://quotes-xi-five.vercel.app): Full-stack PERN quotes application with search, tags, CRUD flows, and REST API integration.
-- [Quotes repository](https://github.com/serlisovyk/Quotes): Source code for the Quotes project.
-- [Pizza demo](https://pizza-client-red.vercel.app/): Full-stack MERN pizza store with catalog filtering, sorting, pagination, and cart state.
-- [Pizza repository](https://github.com/serlisovyk/Pizza): Source code for the Pizza project.
+- [Swoosh demo](https://swoosh.serlisovyk.dev): Online sneaker shop: a Next.js storefront, an admin panel and a NestJS GraphQL API on PostgreSQL in one repository.
+- [Swoosh repository](https://github.com/serlisovyk/Swoosh): Source code for the Swoosh project.
+- [YourBank demo](https://yourbank.serlisovyk.dev/): Four-page bank website in HTML, CSS and plain JavaScript, built with Vite.
+- [YourBank repository](https://github.com/serlisovyk/YourBank): Source code for the YourBank project.
+- [2048 demo](https://2048.serlisovyk.dev/): The 2048 puzzle in plain JavaScript with three board sizes, themes and statistics.
+- [2048 repository](https://github.com/serlisovyk/2048): Source code for the 2048 project.
 
 ## Profiles
 
