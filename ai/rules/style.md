@@ -27,8 +27,12 @@
   themes work. No hex values in components.
 - Orange has three tokens: `primary` is a fill under white text, `accent` is for text and
   icons, `brand` only for lines and dots, its contrast is too low for text.
-- A section is `page-container section-spacing`. The large sizes are `text-hero`, `text-title`
-  and `text-lead`.
+- A section is `page-container section-spacing`. The large sizes are `text-hero`, `text-title`,
+  `text-lead` and `text-subtitle`.
+- No raw sizes in a class, such as `text-[1.1rem]` or `mb-[clamp(…)]`: take a step of the Tailwind
+  scale, or add a token to `@theme`. The text size of `body` is inherited, not repeated.
+- What a bare tag needs everywhere, such as `summary` without its marker, is in the base layer of
+  `globals.css`.
 - A heading is `HeadingTag`, the title of a section `SectionHeading`. They share the weight,
   the spacing and the line height.
 - The focus outline is one for the whole page, in `globals.css`. A component does not remove or
