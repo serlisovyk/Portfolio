@@ -126,6 +126,18 @@ Run linting:
 npm run lint
 ```
 
+Run linting and fix what can be fixed:
+
+```bash
+npm run lint:fix
+```
+
+Check types:
+
+```bash
+npm run typecheck
+```
+
 ## 🌍 Routes
 
 ```http

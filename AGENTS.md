@@ -76,6 +76,7 @@ work. This is the only place that describes the tracker.
 ```bash
 npm run format:check
 npm run lint
+npm run typecheck
 npm run build
 ```
 

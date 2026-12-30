@@ -12,8 +12,8 @@ The branch starts from `my-1036-tailwind-turbopack`: all of them change `package
   They would have to be kept in step by hand, while the warning goes away with an update.
 - Scripts: `lint:fix` and `typecheck`. The second one makes the types of the routes first, so
   it works in a fresh clone.
-- `tsconfig.json`: the path to a file that does not exist goes, and so does what TypeScript 6
-  switches on by itself, unless Next.js writes it back.
+- `tsconfig.json`: the path to a file that does not exist goes. The rest stays: Next.js writes
+  the options back when they are missing, also those TypeScript 6 has by default.
 - `README.md`, `AGENTS.md`: the new scripts. `ai/decisions/`: why TypeScript 6.
 
 **Check:** `npm ci` in a clean copy without `--force`; format, lint, types, build; a mistake
