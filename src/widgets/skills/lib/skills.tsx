@@ -15,7 +15,7 @@ export default function Skills() {
   const hasMore = SKILLS_ITEMS.length > PREVIEW_COUNT
 
   return (
-    <section id="skills" className="section-spacing page-container">
+    <section id="stack" className="section-spacing page-container">
       <SectionHeading>
         {t('my')} {t('skills')}
       </SectionHeading>

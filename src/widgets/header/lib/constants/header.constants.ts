@@ -1,7 +1,7 @@
 export const HEADER_NAV_LINKS = [
   {
     text: 'skills',
-    href: '#skills',
+    href: '#stack',
   },
   {
     text: 'experience',
