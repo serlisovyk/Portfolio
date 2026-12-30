@@ -90,6 +90,9 @@ Install dependencies:
 npm install
 ```
 
+This also sets up a hook: before every commit ESLint and Prettier check the files in it
+and fix what they can.
+
 Run in development mode:
 
 ```bash

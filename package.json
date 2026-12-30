@@ -16,7 +16,8 @@
     "typecheck": "next typegen && tsc --noEmit",
     "size": "size-limit",
     "format": "prettier . --write",
-    "format:check": "prettier . --check"
+    "format:check": "prettier . --check",
+    "prepare": "husky"
   },
   "dependencies": {
     "clsx": "^2.1.1",
@@ -39,6 +40,8 @@
     "babel-plugin-react-compiler": "1.0.0",
     "eslint": "^10.17.0",
     "eslint-config-next": "^16.5.3",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.1",
     "prettier": "^3.10.3",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "size-limit": "^14.3.0",

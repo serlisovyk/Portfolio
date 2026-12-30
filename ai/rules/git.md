@@ -31,7 +31,8 @@
 - Read `git status` and `git diff` before each commit. Nothing unrelated goes in.
 - An agent ends the message with an empty line and
   `Co-Authored-By: Claude <model> <noreply@anthropic.com>`, naming the model it runs on.
-- A hook is never skipped with `--no-verify`: fix what it reports.
+- Before a commit a hook runs ESLint and Prettier on its files and fixes what it can. It does
+  not check types or the build. It is never skipped with `--no-verify`: fix what it reports.
 
 ## Fixes
 
