@@ -1,7 +1,5 @@
 import { FiPlus } from 'react-icons/fi'
-import { cn } from '@/shared/utils'
 import type { AccordionProps } from './types'
-import styles from './accordion.module.css'
 
 export function Accordion({ name, items, isFirstOpen }: AccordionProps) {
   return (
@@ -11,7 +9,7 @@ export function Accordion({ name, items, isFirstOpen }: AccordionProps) {
           key={title}
           name={name}
           open={isFirstOpen && index === 0}
-          className={cn(styles.item, 'group border-outline border-t last:border-b')}
+          className="group border-outline border-t last:border-b"
         >
           <summary className="hover:text-accent text-subtitle flex cursor-pointer items-center justify-between gap-5 py-5 leading-snug font-semibold tracking-tight transition-colors duration-300">
             {title}

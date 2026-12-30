@@ -26,8 +26,11 @@
 
 ## Styles
 
-- Tailwind utilities for layout and states. A CSS module only for what is clearer outside
-  of them, such as keyframes.
+- Styles are Tailwind classes in the markup, no `@apply`. An animation is `--animate-*` with its
+  keyframes in `@theme`, a condition used twice is a `@custom-variant`, such as `dark` and `low` (a
+  low laptop screen).
+- A CSS module is only for what Tailwind has no classes for: anchor positioning, view transitions,
+  animations driven by the scroll. Everything else of that component stays in classes.
 - Colors come from the tokens of `globals.css` (`bg-surface`, `text-foreground`), so both
   themes work. No hex values in components.
 - Orange has three tokens: `primary` is a fill under white text, `accent` is for text and

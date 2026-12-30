@@ -1,5 +1,8 @@
 @import 'tailwindcss' source('../..');
 
+@custom-variant dark (&:where(.dark, .dark *));
+@custom-variant low (@media (width >= 64rem) and (height <= 48.75rem));
+
 :root {
   --bg: #f5f3ef;
   --surface: #ffffff;
@@ -59,6 +62,16 @@ html.dark {
 
   --leading-heading: 1.03;
   --tracking-heading: -0.035em;
+
+  --ease-soft: cubic-bezier(0.3, 0, 0.1, 1);
+
+  --animate-blink: blink 1.15s steps(1) infinite;
+
+  @keyframes blink {
+    50% {
+      opacity: 0;
+    }
+  }
 }
 
 @utility page-container {
@@ -76,6 +89,7 @@ html.dark {
 
 @layer base {
   html {
+    interpolate-size: allow-keywords;
     scroll-padding-top: calc(var(--spacing-header) + 1.25rem);
   }
 
@@ -91,6 +105,24 @@ html.dark {
 
     @variant lg {
       font-size: 1.125rem;
+    }
+  }
+
+  details {
+    &::details-content {
+      height: 0;
+      overflow: clip;
+      transition:
+        height 0.35s var(--ease-soft),
+        content-visibility 0.35s allow-discrete;
+
+      @media (prefers-reduced-motion: reduce) {
+        transition: none;
+      }
+    }
+
+    &[open]::details-content {
+      height: auto;
     }
   }
 
