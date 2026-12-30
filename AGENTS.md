@@ -81,5 +81,3 @@ npm run build
 
 - `npm run format` fixes the formatting.
 - The build needs `NEXT_PUBLIC_SITE_URL`, see `README.md`.
-- On Windows git checks files out with CRLF and `format:check` reports them all. Until
-  MY-1034 fixes that, run `npx prettier . --check --end-of-line auto` there.

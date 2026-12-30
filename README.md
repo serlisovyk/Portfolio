@@ -82,6 +82,8 @@ and JSON-LD.
 
 ## 🚀 Scripts
 
+You need Node.js 24.
+
 Install dependencies:
 
 ```bash
