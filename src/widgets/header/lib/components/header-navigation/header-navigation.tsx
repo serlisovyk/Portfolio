@@ -1,28 +1,25 @@
-import Link from 'next/link'
+'use client'
+
 import { useTranslations } from 'next-intl'
-import { HEADER_NAV_LINKS } from '../../constants'
+import { HEADER_SECTIONS } from '../../constants'
+import { useCurrentSection } from '../../hooks'
+import HeaderNavigationItem from '../header-navigation-item'
 
 export default function HeaderNavigation() {
-  const t = useTranslations('common')
+  const t = useTranslations('header')
+
+  const currentSection = useCurrentSection()
 
   return (
-    <nav>
-      <ul className="flex items-center gap-3 sm:gap-5">
-        {HEADER_NAV_LINKS.map(({ text, href }) => (
-          <li key={text}>
-            <Link
-              href={href}
-              className="group text-muted hover:text-accent theme-transition relative inline-block whitespace-nowrap"
-            >
-              {t(text)}
-              <span
-                aria-hidden
-                className="bg-brand absolute -bottom-0.5 left-0 h-0.5 w-full origin-left scale-x-0 transition-transform duration-400 group-hover:scale-x-100"
-              />
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </nav>
+    <ul className="menu:flex-row menu:gap-1.5 flex flex-col">
+      {HEADER_SECTIONS.map((section) => (
+        <HeaderNavigationItem
+          key={section}
+          href={`#${section}`}
+          label={t(section)}
+          isCurrent={section === currentSection}
+        />
+      ))}
+    </ul>
   )
 }

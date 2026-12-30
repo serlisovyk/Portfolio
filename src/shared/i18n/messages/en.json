@@ -25,5 +25,15 @@
     "name-surname": "Serhii Lisovyk",
     "about-text": "I live in Dnipro. I started from scratch; now I build websites at Symfio and am finishing my degree at Dnipro University of Technology. I like it when a complex interface feels simple. In the evenings I write my own projects and work out how everything runs, all the way down to the server. Certificates and recommendations from colleagues are in my LinkedIn profile.",
     "source-code": "Source code on GitHub (opens in a new tab)"
+  },
+  "header": {
+    "navigation": "Main menu",
+    "menu": "Menu",
+    "home": "serlisovyk, back to top",
+    "experience": "Experience",
+    "projects": "Pet projects",
+    "stack": "Stack",
+    "about": "About",
+    "contact": "Contact me"
   }
 }

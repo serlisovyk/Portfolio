@@ -15,13 +15,13 @@ export default async function Home({ params }: LocalePageProps) {
   setRequestLocale(currentLocale)
 
   return (
-    <div className="min-h-full overflow-hidden">
+    <div className="min-h-full overflow-x-clip">
       <Header />
-      <main className="md:pt-32">
+      <main>
         <Intro />
-        <Skills />
         <Experience />
         <Projects />
+        <Skills />
         <About />
       </main>
       <Footer />

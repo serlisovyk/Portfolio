@@ -40,6 +40,8 @@ html.dark {
 }
 
 @theme {
+  --breakpoint-menu: 73.75rem;
+
   --color-background: var(--bg);
   --color-surface: var(--surface);
   --color-surface-strong: var(--surface-strong);
@@ -58,6 +60,7 @@ html.dark {
   --text-subtitle: clamp(1.1875rem, 1.4vw, 1.4375rem);
 
   --spacing-header: 4.375rem;
+  --spacing-below-header: calc(100svh - var(--spacing-header));
   --spacing-heading: clamp(2.25rem, 4vw, 4rem);
 
   --leading-heading: 1.03;
