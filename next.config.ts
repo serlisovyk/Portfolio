@@ -3,10 +3,12 @@ import createNextIntlPlugin from 'next-intl/plugin'
 
 const nextConfig: NextConfig = {
   reactCompiler: true,
-  reactStrictMode: true,
   poweredByHeader: false,
-  compress: true,
-  productionBrowserSourceMaps: false,
+  // Both options write their own text into AGENTS.md.
+  agentRules: false,
+  experimental: {
+    agentUpgrade: false,
+  },
   images: {
     formats: ['image/avif', 'image/webp'],
   },
