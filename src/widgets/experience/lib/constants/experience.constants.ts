@@ -1,13 +1,11 @@
-export const EXPERIENCE_ITEMS = [
+import type { Job } from '../types'
+
+export const JOBS: readonly Job[] = [
   {
-    id: 1,
-    time: '2024 — Present',
-    state: 'Full-time | Office',
-    company: {
-      logo: '/companies/symfio.png',
-      link: 'https://symfio.de',
-      name: 'Symfio',
-    },
+    id: 'symfio',
+    company: 'Symfio',
+    link: 'https://symfio.de',
+    mark: '/companies/symfio-mark.png',
     role: 'Fullstack Developer',
     technologies: [
       'Next.js',
@@ -29,6 +27,15 @@ export const EXPERIENCE_ITEMS = [
       'Codex',
       'Cursor',
     ],
-    text: 'experience-symfio',
+    stats: ['since', 'sites', 'lighthouse'],
+    topics: [
+      { id: 'form-builder', points: ['renderers', 'fields', 'preview'] },
+      { id: 'agents', points: ['rules', 'parallel', 'approval'] },
+      { id: 'catalog', points: ['filters', 'compare', 'gallery'] },
+      { id: 'requests', points: ['forms', 'calculator', 'analytics'] },
+      { id: 'themes', points: ['redesign', 'modes', 'tokens'] },
+      { id: 'accessibility', points: ['contrast', 'keyboard', 'panel'] },
+      { id: 'quality', points: ['loading', 'structured-data', 'tests'] },
+    ],
   },
 ]

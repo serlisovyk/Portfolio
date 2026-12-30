@@ -1,0 +1,59 @@
+@property --ring {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 0%;
+}
+
+.line,
+.trail {
+  --color: var(--outline-strong);
+
+  background:
+    repeating-linear-gradient(var(--color) 0 1px, transparent 1px 12px),
+    linear-gradient(90deg, transparent 7px, var(--color) 7px 8px, transparent 8px);
+}
+
+.trail {
+  --color: var(--brand);
+
+  clip-path: inset(0 0 100%);
+}
+
+.badge {
+  background: conic-gradient(var(--brand) var(--ring), var(--outline-strong) 0);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .rail {
+      view-timeline-name: --rail;
+      view-timeline-inset: var(--spacing-pinned)
+        calc(100dvh - var(--spacing-pinned) - var(--spacing-badge));
+    }
+
+    .badge,
+    .trail {
+      animation-name: fill-ring;
+      animation-timing-function: linear;
+      animation-fill-mode: both;
+      animation-timeline: --rail;
+      animation-range: contain;
+    }
+
+    .trail {
+      animation-name: draw-trail;
+    }
+  }
+}
+
+@keyframes fill-ring {
+  to {
+    --ring: 100%;
+  }
+}
+
+@keyframes draw-trail {
+  to {
+    clip-path: inset(0 0 var(--spacing-badge));
+  }
+}

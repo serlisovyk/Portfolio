@@ -20,6 +20,7 @@
 
   @variant lg {
     --spacing-header: 5rem;
+    --spacing-badge: 7.5rem;
   }
 }
 
@@ -69,6 +70,8 @@ html.dark {
   );
   --spacing-clock: 6.5ch;
   --text-hero-low: clamp(2.875rem, 5vw, 5rem);
+  --spacing-badge: 3rem;
+  --spacing-pinned: calc(var(--spacing-header) + 2.5rem);
 
   --leading-heading: 1.03;
   --tracking-heading: -0.035em;

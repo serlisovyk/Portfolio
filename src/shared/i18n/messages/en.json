@@ -10,7 +10,6 @@
     "show-more": "Show more",
     "show-less": "Show less",
     "my-resume": "My resume",
-    "experience-symfio": "I build websites where people choose a car and send a request to a dealer. I develop the shared components and the form builder these sites are made of. I work on the catalog with filters and car comparison, connect forms to the sites, and look after accessibility and speed. For the form builder I set up a workflow for AI agents: they take a task from the ticket to the merge request, but push code only after my approval.",
     "pet": "Pet",
     "swoosh-text": "A complete online sneaker shop: a catalog with filters, a cart, payments, emails and a Telegram bot that reports new orders. The shop, the admin panel and the API live in one repository.",
     "swoosh-image-alt": "Home page of the Swoosh shop with a choice of sneaker color",
@@ -39,5 +38,95 @@
     "experience": "Experience",
     "location": "Dnipro",
     "photo-alt": "Serhii Lisovyk"
+  },
+  "experience": {
+    "title": "Experience",
+    "description": "I came into development from scratch and grew into production work. This is what I do every day.",
+    "jobs": {
+      "symfio": {
+        "period": "November 2024 — present",
+        "employment": "full-time",
+        "intro": "I build websites where people choose a car and send a request to a dealer. I develop the shared components and the form builder these sites are made of.",
+        "stats": {
+          "since": {
+            "value": "since 2024",
+            "label": "in production"
+          },
+          "sites": {
+            "value": "20+",
+            "label": "dealer websites"
+          },
+          "lighthouse": {
+            "value": "90+",
+            "label": "Lighthouse Performance"
+          }
+        },
+        "topics": {
+          "form-builder": {
+            "title": "Form builder",
+            "text": "I develop an internal editor: a form is put together from ready-made fields and appears on a dealer website with no new markup.",
+            "points": {
+              "renderers": "One schema works in three renderers: Ant Design, Bootstrap and our own",
+              "fields": "Phone mask, rating, searchable lists, translations",
+              "preview": "Preview and a clear history of changes"
+            }
+          },
+          "agents": {
+            "title": "Working with AI agents",
+            "text": "I set up a harness for the form builder: rules, skills and checks that an agent follows to take a task from the ticket to the merge request.",
+            "points": {
+              "rules": "One set of rules for Claude Code, Codex and Cursor",
+              "parallel": "Independent tasks run in parallel, each in its own worktree",
+              "approval": "The agent runs the tests itself, but pushes code only after my approval"
+            }
+          },
+          "catalog": {
+            "title": "Car catalog and search",
+            "text": "I build the pages on which a buyer chooses a car.",
+            "points": {
+              "filters": "Linked filters, ranges and chips of the chosen values",
+              "compare": "Comparison with similar cars and favorites",
+              "gallery": "Gallery, documents and the car card"
+            }
+          },
+          "requests": {
+            "title": "Forms and requests",
+            "text": "Forms bring the dealer customers, so they have to work without surprises.",
+            "points": {
+              "forms": "Connected the forms from the builder to the websites",
+              "calculator": "A financing calculator with the data of a particular car",
+              "analytics": "The value of a request is sent to Google Analytics"
+            }
+          },
+          "themes": {
+            "title": "Websites and themes",
+            "text": "From shared components I put together websites with different characters.",
+            "points": {
+              "redesign": "Redesign of a dealer website: from the home page to the car page",
+              "modes": "Light and dark themes",
+              "tokens": "Moving the shared components to design tokens"
+            }
+          },
+          "accessibility": {
+            "title": "Accessibility",
+            "text": "A website should be comfortable to use from a keyboard and with low vision.",
+            "points": {
+              "contrast": "WCAG AA contrast and large tap targets",
+              "keyboard": "Keyboard controls and focus that returns",
+              "panel": "A panel for text size and contrast"
+            }
+          },
+          "quality": {
+            "title": "Speed and quality",
+            "text": "Together with the team we are moving the websites to a new stack: Lighthouse Performance of 90 and above.",
+            "points": {
+              "loading": "Heavy blocks loaded on demand, AVIF",
+              "structured-data": "JSON-LD markup for search",
+              "tests": "Jest, Vitest and e2e tests with screenshots"
+            }
+          }
+        }
+      }
+    }
   }
 }
