@@ -19,6 +19,7 @@ There is no `entities` layer:
   another one of its own layer, except inside `shared`.
 - From outside, a module is imported through its `index` file: `@/widgets/header`, not
   `@/widgets/header/lib/header`. Inside a module imports are relative.
+- `shared/ui` has one index with named exports: `import { Button, Tags } from '@/shared/ui'`.
 - `src/app/[locale]/page.tsx` only composes widgets.
 - Metadata and JSON-LD are set in `src/app/[locale]/layout.tsx` from the constants of
   `shared`.
