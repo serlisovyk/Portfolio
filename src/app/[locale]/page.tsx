@@ -16,7 +16,7 @@ export default async function Home({ params }: LocalePageProps) {
   setRequestLocale(currentLocale)
 
   return (
-    <div className="min-h-full overflow-x-clip">
+    <div id="top" className="min-h-full overflow-x-clip">
       <Header />
       <main>
         <Intro />

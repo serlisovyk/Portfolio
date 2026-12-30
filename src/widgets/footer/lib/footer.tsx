@@ -1,27 +1,46 @@
-import { useTranslations } from 'next-intl'
-import { SiGithub } from 'react-icons/si'
+import { getTranslations } from 'next-intl/server'
+import { FiArrowUp, FiCode } from 'react-icons/fi'
+import Socials from '@/features/socials'
+import { ExternalLink } from '@/shared/ui'
 import { REPOSITORY_LINK } from '@/shared/constants'
 import CurrentYear from './components/current-year'
 
-export default function Footer() {
-  const t = useTranslations('common')
+export default async function Footer() {
+  const t = await getTranslations('footer')
 
   return (
-    <footer className="border-outline text-muted flex items-center justify-center gap-1 border-t py-6 text-sm">
-      <p>
-        {t('name-surname')} · <CurrentYear buildYear={new Date().getFullYear()} />
-      </p>
+    <footer className="bg-surface text-muted">
+      <div className="border-outline page-container flex flex-wrap items-center justify-between gap-x-8 gap-y-5 border-t py-7">
+        <p className="text-balance">
+          {t('name')} · {t('location')} ·{' '}
+          <CurrentYear buildYear={new Date().getFullYear()} />
+        </p>
 
-      <a
-        href={REPOSITORY_LINK}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label={t('source-code')}
-        title={t('source-code')}
-        className="hover:text-foreground inline-flex size-10 items-center justify-center rounded-md transition-colors duration-300"
-      >
-        <SiGithub size={20} aria-hidden="true" />
-      </a>
+        <div className="flex flex-wrap items-center gap-x-8 gap-y-3 max-sm:w-full">
+          <Socials />
+
+          <ExternalLink
+            href={REPOSITORY_LINK}
+            aria-label={t('source-code-label')}
+            className="hover:text-accent inline-flex min-h-11 items-center gap-2 transition-colors duration-300"
+          >
+            <FiCode size={18} aria-hidden="true" />
+            {t('source-code')}
+          </ExternalLink>
+
+          <a
+            href="#top"
+            className="group hover:text-accent inline-flex min-h-11 items-center gap-2 transition-colors duration-300 max-sm:ml-auto"
+          >
+            {t('back-to-top')}
+            <FiArrowUp
+              size={18}
+              aria-hidden="true"
+              className="transition-transform duration-300 group-hover:-translate-y-1"
+            />
+          </a>
+        </div>
+      </div>
     </footer>
   )
 }

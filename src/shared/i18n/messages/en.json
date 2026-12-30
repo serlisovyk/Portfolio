@@ -8,9 +8,7 @@
     "show-more": "Show more",
     "show-less": "Show less",
     "my-resume": "My resume",
-    "name-surname": "Serhii Lisovyk",
-    "about-text": "I live in Dnipro. I started from scratch; now I build websites at Symfio and am finishing my degree at Dnipro University of Technology. I like it when a complex interface feels simple. In the evenings I write my own projects and work out how everything runs, all the way down to the server. Certificates and recommendations from colleagues are in my LinkedIn profile.",
-    "source-code": "Source code on GitHub (opens in a new tab)"
+    "about-text": "I live in Dnipro. I started from scratch; now I build websites at Symfio and am finishing my degree at Dnipro University of Technology. I like it when a complex interface feels simple. In the evenings I write my own projects and work out how everything runs, all the way down to the server. Certificates and recommendations from colleagues are in my LinkedIn profile."
   },
   "header": {
     "navigation": "Main menu",
@@ -175,5 +173,12 @@
   "contacts": {
     "title": "Got an idea?\nWrite to me",
     "text": "Discuss a project, ask a question about the code or just say hello. Telegram is the fastest way."
+  },
+  "footer": {
+    "name": "Serhii Lisovyk",
+    "location": "Dnipro, Ukraine",
+    "source-code": "Source code",
+    "source-code-label": "Source code on GitHub (opens in a new tab)",
+    "back-to-top": "Back to top"
   }
 }
