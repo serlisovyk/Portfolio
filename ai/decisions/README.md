@@ -32,5 +32,6 @@ without being asked; the author confirms it.
 - [No automated tests](2026-08-01-no-automated-tests.md)
 - [Fullstack, and one spelling of the name per language](2026-12-29-role-and-name.md)
 - [Local merges without pull requests](2026-12-29-local-merges.md)
+- [Size limits](2026-12-30-size-limits.md)
 - [TypeScript 6, not 7](2026-12-30-typescript-6.md)
 - [Tailwind through Turbopack, without PostCSS](2026-12-30-tailwind-without-postcss.md)

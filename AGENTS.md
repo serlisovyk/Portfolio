@@ -78,7 +78,10 @@ npm run format:check
 npm run lint
 npm run typecheck
 npm run build
+npm run size
 ```
 
 - `npm run format` fixes the formatting.
+- `size` measures the last build. A limit is raised only with a reason, see
+  `ai/decisions/2026-12-30-size-limits.md`.
 - The build needs `NEXT_PUBLIC_SITE_URL`, see `README.md`.

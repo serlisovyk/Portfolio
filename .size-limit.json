@@ -1,0 +1,35 @@
+[
+  {
+    "name": "JavaScript",
+    "path": ".next/static/**/*.js",
+    "gzip": true,
+    "limit": "300 kB"
+  },
+  {
+    "name": "CSS",
+    "path": ".next/static/**/*.css",
+    "gzip": true,
+    "limit": "7 kB"
+  },
+  {
+    "name": "Fonts",
+    "path": ".next/static/**/*.woff2",
+    "gzip": false,
+    "brotli": false,
+    "limit": "230 kB"
+  },
+  {
+    "name": "Pictures",
+    "path": "public/**/*.{avif,gif,jpg,png,svg,webp}",
+    "gzip": false,
+    "brotli": false,
+    "limit": "215 kB"
+  },
+  {
+    "name": "CV",
+    "path": "public/*.pdf",
+    "gzip": false,
+    "brotli": false,
+    "limit": "160 kB"
+  }
+]

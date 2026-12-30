@@ -14,6 +14,7 @@
     "lint": "eslint",
     "lint:fix": "eslint --fix",
     "typecheck": "next typegen && tsc --noEmit",
+    "size": "size-limit",
     "format": "prettier . --write",
     "format:check": "prettier . --check"
   },
@@ -30,6 +31,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@size-limit/file": "^14.3.0",
     "@tailwindcss/turbopack": "^4.3.5",
     "@types/node": "^24.19.5",
     "@types/react": "^19.3.4",
@@ -39,6 +41,7 @@
     "eslint-config-next": "^16.5.3",
     "prettier": "^3.10.3",
     "prettier-plugin-tailwindcss": "^0.8.1",
+    "size-limit": "^14.3.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
   }

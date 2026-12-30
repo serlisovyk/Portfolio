@@ -138,6 +138,12 @@ Check types:
 npm run typecheck
 ```
 
+Check the size of the build, after `npm run build`:
+
+```bash
+npm run size
+```
+
 ## 🌍 Routes
 
 ```http
