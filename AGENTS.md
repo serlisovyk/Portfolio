@@ -21,7 +21,7 @@ and stays small: clean, practical, readable by a stranger.
 | Styles       | Tailwind CSS; CSS modules only for local animations  |
 | Languages    | next-intl: `en` (default), `uk`, `ru`                |
 | Theme        | next-themes: dark (default) and light                |
-| Animation    | GSAP                                                 |
+| Animation    | CSS and browser APIs, no library                     |
 | Icons        | React Icons                                          |
 | Environment  | Checked with Zod                                     |
 | Code quality | ESLint, Prettier with the Tailwind plugin            |

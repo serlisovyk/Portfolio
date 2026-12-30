@@ -30,7 +30,6 @@ configuration, and SEO helpers.
 - Feature-Sliced Design
 - next-intl
 - next-themes
-- GSAP
 - Zod
 - React Icons
 - ESLint

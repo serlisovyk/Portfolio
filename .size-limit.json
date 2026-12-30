@@ -3,7 +3,7 @@
     "name": "JavaScript",
     "path": ".next/static/**/*.js",
     "gzip": true,
-    "limit": "300 kB"
+    "limit": "275 kB"
   },
   {
     "name": "CSS",

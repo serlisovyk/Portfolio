@@ -7,7 +7,7 @@ A small personal site. It should be polished, not large.
 - CMS, database, authentication, API routes, server actions, sending email
 - Analytics dashboards, state managers
 - Component libraries in place of the own components
-- Animation libraries beyond GSAP
+- Animation libraries
 - Test frameworks
 
 ## Weighing a change
