@@ -37,9 +37,11 @@ Where things are. How to write them: `ai/rules/`. Why they are so: `ai/decisions
 | `widgets/about`                   | About the author, profiles, the skyline of Dnipro  |
 | `widgets/contacts`                | The invitation to write: Telegram and email        |
 | `widgets/footer`                  | Name, city, year, links, the way back to the top   |
+| `widgets/player`                  | The music player in the left bottom corner         |
 | `features/language-switcher`      | Switch between the three languages                 |
 | `features/theme-toggle`           | Dark and light                                     |
 | `features/socials`                | Links to profiles                                  |
+| `features/music`                  | Music made by the browser, shared state, button    |
 | `shared/config`                   | Environment variables, checked with Zod            |
 | `shared/constants`                | Contacts, SEO texts and JSON-LD, cookies           |
 | `shared/i18n`                     | Languages, routing, navigation                     |

@@ -42,7 +42,7 @@ configuration, and SEO helpers.
 src/
   app/        Next.js routes, layout, global styles, metadata
   widgets/    Page sections composed into the portfolio page
-  features/   Reusable feature-level UI: socials, language switcher, theme toggle
+  features/   Reusable feature-level UI: socials, language switcher, theme toggle, music
   shared/     Shared UI, providers, theme, i18n, config, constants
 public/       Photo, project screenshots, company logos, llms.txt
 ai/           How the work on this repository is done: workflow, rules, skills
