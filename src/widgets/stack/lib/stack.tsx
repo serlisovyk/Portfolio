@@ -6,8 +6,10 @@ export default async function Stack() {
   const t = await getTranslations('stack')
 
   return (
-    <section id="stack" className="section-spacing page-container">
-      <SectionHeading description={t('description')}>{t('title')}</SectionHeading>
+    <section id="stack" className="section-spacing">
+      <div className="page-container">
+        <SectionHeading description={t('description')}>{t('title')}</SectionHeading>
+      </div>
 
       <StackBoard />
     </section>

@@ -2,6 +2,7 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 @custom-variant low (@media (width >= 64rem) and (height <= 48.75rem));
+@custom-variant physics (@media (scripting: enabled) and (prefers-reduced-motion: no-preference));
 
 :root {
   --bg: #f5f3ef;
@@ -86,6 +87,14 @@ html.dark {
   @keyframes blink {
     50% {
       opacity: 0;
+    }
+  }
+
+  --animate-reveal: reveal 0s 6s forwards;
+
+  @keyframes reveal {
+    to {
+      opacity: 1;
     }
   }
 
