@@ -30,3 +30,8 @@ export interface StackCardProps {
   technology?: Technology
   onClose: () => void
 }
+
+export interface StackActionsProps {
+  onShake: () => void
+  onRedrop: () => void
+}

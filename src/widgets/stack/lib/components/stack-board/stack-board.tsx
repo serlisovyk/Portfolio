@@ -1,12 +1,14 @@
 'use client'
 
 import { useState } from 'react'
+import { flushSync } from 'react-dom'
 import { useTranslations } from 'next-intl'
 import { Button, SegmentedControl } from '@/shared/ui'
 import { cn } from '@/shared/utils'
 import { STACK_GROUP_IDS, STACK_GROUPS, TECHNOLOGIES } from '../../constants'
 import { usePile } from '../../hooks'
 import type { StackFilter, Technology } from '../../types'
+import StackActions from '../stack-actions'
 import StackCard from '../stack-card'
 import StackChip from '../stack-chip'
 import styles from '../stack-card/stack-card.module.css'
@@ -19,7 +21,11 @@ export default function StackBoard() {
   const [chosen, setChosen] = useState<Technology>()
 
   const chosenIndex = chosen ? TECHNOLOGIES.indexOf(chosen) : -1
-  const { boxRef, listRef, anchorRef } = usePile(filter, isExpanded, chosenIndex)
+  const { boxRef, listRef, anchorRef, shake, drop } = usePile(
+    filter,
+    isExpanded,
+    chosenIndex,
+  )
 
   const options = [
     { value: 'all' as const, label: t('all') },
@@ -40,9 +46,14 @@ export default function StackBoard() {
     setChosen(undefined)
   }
 
+  function redrop() {
+    flushSync(() => changeFilter('all'))
+    drop()
+  }
+
   return (
     <>
-      <div className="page-container">
+      <div className="page-container flex flex-wrap items-center justify-between gap-4">
         <SegmentedControl
           label={t('group')}
           options={options}
@@ -50,6 +61,8 @@ export default function StackBoard() {
           onChange={changeFilter}
           className="scrollbar-none max-md:flex-nowrap max-md:overflow-x-auto max-md:*:shrink-0"
         />
+
+        <StackActions onShake={shake} onRedrop={redrop} />
       </div>
 
       <div
