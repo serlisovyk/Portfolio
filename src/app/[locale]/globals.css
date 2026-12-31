@@ -105,6 +105,35 @@ html.dark {
       stroke-dashoffset: 1.02;
     }
   }
+
+  --animate-city-line: city-line 3.6s cubic-bezier(0.45, 0, 0.2, 1) backwards;
+  --animate-city-floors: city-line 1.8s cubic-bezier(0.45, 0, 0.2, 1) 2.4s backwards;
+  --animate-city-fade: city-fade 0.9s 3.1s backwards;
+  --animate-city-twinkle: city-twinkle 6s infinite;
+
+  @keyframes city-line {
+    from {
+      stroke-dasharray: 1 2;
+      stroke-dashoffset: 1.01;
+    }
+
+    to {
+      stroke-dasharray: 1 2;
+      stroke-dashoffset: 0;
+    }
+  }
+
+  @keyframes city-fade {
+    from {
+      opacity: 0;
+    }
+  }
+
+  @keyframes city-twinkle {
+    50% {
+      opacity: 0.12;
+    }
+  }
 }
 
 @utility page-container {
