@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { prefersReducedMotion } from '../utils'
+import { prefersReducedMotion } from '@/shared/utils'
 
 export function useRecording() {
   const videoRef = useRef<HTMLVideoElement>(null)

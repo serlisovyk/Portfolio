@@ -1,4 +1,4 @@
-import { prefersReducedMotion } from './motion.util'
+import { prefersReducedMotion } from '@/shared/utils'
 
 export function withViewTransition(update: () => void) {
   if (!document.startViewTransition || prefersReducedMotion()) {
