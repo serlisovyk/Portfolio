@@ -205,6 +205,9 @@
     "interests": "I like it when a complex interface feels simple. In the evenings I write my own projects and work out how everything runs, all the way down to the server.",
     "skyline-label": "The skyline of Dnipro in one line"
   },
+  "mascot": {
+    "label": "A mini version of Serhii: a robot in a hoodie and glasses, holding a marker"
+  },
   "contacts": {
     "title": "Got an idea?\nWrite to me",
     "text": "Discuss a project, ask a question about the code or just say hello. Telegram is the fastest way."

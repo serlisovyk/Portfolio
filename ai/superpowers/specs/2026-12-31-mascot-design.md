@@ -19,8 +19,8 @@ decoration with a text alternative; nothing on the page depends on it.
 
 ## Where it stands
 
-- From `lg`: on the right, over the empty end of the skyline, feet near the embankment.
-- Below `lg`: under the city, on the right, in room of its own.
+- From `md`: on the right, over the empty end of the skyline, feet near the embankment.
+- Below `md`: under the city, on the right, in room of its own.
 - Its box has a fixed ratio, so nothing moves when the picture or the canvas arrives.
 
 ## Text
