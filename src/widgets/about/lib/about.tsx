@@ -1,4 +1,5 @@
 import { getTranslations } from 'next-intl/server'
+import { MusicButton } from '@/features/music'
 import Socials from '@/features/socials'
 import { SectionHeading } from '@/shared/ui'
 import CitySkyline from './components/city-skyline'
@@ -16,7 +17,10 @@ export default async function About() {
           <p>{t('interests')}</p>
         </div>
 
-        <Socials className="mt-8" />
+        <div className="mt-8 flex flex-wrap items-center gap-3">
+          <MusicButton />
+          <Socials />
+        </div>
       </div>
 
       <CitySkyline />

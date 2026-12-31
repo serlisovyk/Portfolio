@@ -215,5 +215,40 @@
     "source-code": "Source code",
     "source-code-label": "Source code on GitHub (opens in a new tab)",
     "back-to-top": "Back to top"
+  },
+  "player": {
+    "label": "Music",
+    "start": "Play music",
+    "stop": "Stop music",
+    "pause": "Pause",
+    "previous": "Previous track",
+    "next": "Next track",
+    "seek": "Position in the track",
+    "volume": "Volume",
+    "list": "Track list",
+    "now-playing": "Now playing: {title}",
+    "tempo": "{style}, {bpm} BPM",
+    "tracks": {
+      "evening-code": {
+        "title": "Evening code",
+        "style": "Lo-fi"
+      },
+      "riverside": {
+        "title": "Riverside",
+        "style": "Ambient"
+      },
+      "first-deploy": {
+        "title": "First deploy",
+        "style": "Chill-hop"
+      },
+      "quiet-mode": {
+        "title": "Quiet mode",
+        "style": "Piano"
+      },
+      "night-train": {
+        "title": "Night train",
+        "style": "Synthwave"
+      }
+    }
   }
 }

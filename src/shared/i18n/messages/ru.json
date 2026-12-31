@@ -215,5 +215,40 @@
     "source-code": "Исходный код",
     "source-code-label": "Исходный код на GitHub (откроется в новой вкладке)",
     "back-to-top": "Наверх"
+  },
+  "player": {
+    "label": "Музыка",
+    "start": "Включить музыку",
+    "stop": "Выключить музыку",
+    "pause": "Пауза",
+    "previous": "Предыдущий трек",
+    "next": "Следующий трек",
+    "seek": "Перемотка",
+    "volume": "Громкость",
+    "list": "Список треков",
+    "now-playing": "Сейчас играет: {title}",
+    "tempo": "{style}, {bpm} BPM",
+    "tracks": {
+      "evening-code": {
+        "title": "Вечерний код",
+        "style": "Лоу-фай"
+      },
+      "riverside": {
+        "title": "Набережная",
+        "style": "Эмбиент"
+      },
+      "first-deploy": {
+        "title": "Первый деплой",
+        "style": "Чилл-хоп"
+      },
+      "quiet-mode": {
+        "title": "Тихий режим",
+        "style": "Пианино"
+      },
+      "night-train": {
+        "title": "Ночной поезд",
+        "style": "Синтвейв"
+      }
+    }
   }
 }

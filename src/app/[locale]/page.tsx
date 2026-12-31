@@ -7,6 +7,7 @@ import Projects from '@/widgets/projects'
 import About from '@/widgets/about'
 import Contacts from '@/widgets/contacts'
 import Footer from '@/widgets/footer'
+import { MusicProvider } from '@/features/music'
 import { getCurrentLocale } from '@/shared/i18n'
 import { LocalePageProps } from '@/shared/types'
 
@@ -16,17 +17,19 @@ export default async function Home({ params }: LocalePageProps) {
   setRequestLocale(currentLocale)
 
   return (
-    <div id="top" className="min-h-full overflow-x-clip">
-      <Header />
-      <main>
-        <Intro />
-        <Experience />
-        <Projects />
-        <Stack />
-        <About />
-        <Contacts />
-      </main>
-      <Footer />
-    </div>
+    <MusicProvider>
+      <div id="top" className="min-h-full overflow-x-clip">
+        <Header />
+        <main>
+          <Intro />
+          <Experience />
+          <Projects />
+          <Stack />
+          <About />
+          <Contacts />
+        </main>
+        <Footer />
+      </div>
+    </MusicProvider>
   )
 }

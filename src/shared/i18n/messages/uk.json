@@ -215,5 +215,40 @@
     "source-code": "Вихідний код",
     "source-code-label": "Вихідний код на GitHub (відкриється в новій вкладці)",
     "back-to-top": "Нагору"
+  },
+  "player": {
+    "label": "Музика",
+    "start": "Увімкнути музику",
+    "stop": "Вимкнути музику",
+    "pause": "Пауза",
+    "previous": "Попередній трек",
+    "next": "Наступний трек",
+    "seek": "Перемотування",
+    "volume": "Гучність",
+    "list": "Список треків",
+    "now-playing": "Зараз грає: {title}",
+    "tempo": "{style}, {bpm} BPM",
+    "tracks": {
+      "evening-code": {
+        "title": "Вечірній код",
+        "style": "Лоу-фай"
+      },
+      "riverside": {
+        "title": "Набережна",
+        "style": "Ембієнт"
+      },
+      "first-deploy": {
+        "title": "Перший деплой",
+        "style": "Чил-хоп"
+      },
+      "quiet-mode": {
+        "title": "Тихий режим",
+        "style": "Піаніно"
+      },
+      "night-train": {
+        "title": "Нічний поїзд",
+        "style": "Синтвейв"
+      }
+    }
   }
 }
