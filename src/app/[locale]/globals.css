@@ -82,6 +82,12 @@ html.dark {
 
   --ease-soft: cubic-bezier(0.3, 0, 0.1, 1);
 
+  --radius-player: 2.375rem;
+  --spacing-player-wide: min(25rem, 100vw - 1.75rem);
+  --spacing-player-panel: calc(var(--spacing-player-wide) - 2px);
+  --spacing-player-screen: clamp(4rem, 22dvh, 9.375rem);
+  --spacing-player-tall: min(39rem, 100dvh - var(--spacing-header) - 2.5rem);
+
   --animate-blink: blink 1.15s steps(1) infinite;
 
   @keyframes blink {
@@ -132,6 +138,22 @@ html.dark {
   @keyframes city-twinkle {
     50% {
       opacity: 0.12;
+    }
+  }
+
+  --animate-record: record 7s linear infinite;
+
+  @keyframes record {
+    to {
+      rotate: 1turn;
+    }
+  }
+
+  --animate-equalize: equalize 0.9s ease-in-out infinite alternate;
+
+  @keyframes equalize {
+    from {
+      scale: 1 0.2;
     }
   }
 }

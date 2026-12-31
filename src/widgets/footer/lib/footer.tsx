@@ -8,7 +8,7 @@ export default async function Footer() {
   const t = await getTranslations('footer')
 
   return (
-    <footer className="bg-surface text-muted">
+    <footer className="bg-surface text-muted pb-16 lg:pb-20">
       <div className="border-outline page-container flex flex-wrap items-center justify-between gap-x-8 gap-y-5 border-t py-7">
         <p className="text-balance">
           {t('name')} · {t('location')} · {new Date().getFullYear()}

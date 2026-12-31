@@ -7,6 +7,7 @@ import Projects from '@/widgets/projects'
 import About from '@/widgets/about'
 import Contacts from '@/widgets/contacts'
 import Footer from '@/widgets/footer'
+import Player from '@/widgets/player'
 import { MusicProvider } from '@/features/music'
 import { getCurrentLocale } from '@/shared/i18n'
 import { LocalePageProps } from '@/shared/types'
@@ -29,6 +30,7 @@ export default async function Home({ params }: LocalePageProps) {
           <Contacts />
         </main>
         <Footer />
+        <Player />
       </div>
     </MusicProvider>
   )
