@@ -37,3 +37,4 @@ without being asked; the author confirms it.
 - [Size limits](2026-12-30-size-limits.md)
 - [TypeScript 6, not 7](2026-12-30-typescript-6.md)
 - [Tailwind through Turbopack, without PostCSS](2026-12-30-tailwind-without-postcss.md)
+- [The mascot is drawn with three, on demand](2026-12-31-mascot-in-3d.md)

@@ -28,9 +28,9 @@ This site presents Serhii Lisovyk's skills, commercial experience, selected proj
 
 ## Technical Context
 
-- Stack: Next.js, React, TypeScript, Tailwind CSS, next-intl, next-themes.
+- Stack: Next.js, React, TypeScript, Tailwind CSS, next-intl, next-themes, three.
 - Languages: English, Ukrainian, Russian.
-- Site features: responsive layout, dark/light theme, localized metadata, Open Graph metadata, sitemap, robots.txt, JSON-LD, and optimized images via `next/image`.
+- Site features: responsive layout, dark/light theme, localized metadata, Open Graph metadata, sitemap, robots.txt, JSON-LD, a 3D mascot, and optimized images via `next/image`.
 
 ## Contact
 

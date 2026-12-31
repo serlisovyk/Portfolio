@@ -16,6 +16,7 @@ configuration, and SEO helpers.
 - Intro, about, skills, experience, projects, contacts, header, and footer sections
 - Responsive layout for desktop, tablet, and mobile screens
 - Optimized local images with `next/image`
+- A 3D mascot that loads on demand, with a picture in its place until then
 - SEO metadata, Open Graph, Twitter cards, sitemap, robots.txt, and JSON-LD
 - `llms.txt` for LLM-oriented site context
 - Environment validation with Zod
@@ -31,6 +32,7 @@ configuration, and SEO helpers.
 - next-intl
 - next-themes
 - Zod
+- three
 - React Icons
 - ESLint
 - Prettier
@@ -42,7 +44,7 @@ configuration, and SEO helpers.
 src/
   app/        Next.js routes, layout, global styles, metadata
   widgets/    Page sections composed into the portfolio page
-  features/   Reusable feature-level UI: socials, language switcher, theme toggle, music
+  features/   Reusable feature-level UI: socials, language switcher, theme toggle, music, 3D mascot
   shared/     Shared UI, providers, theme, i18n, config, constants
 public/       Photo, project screenshots, company logos, llms.txt
 ai/           How the work on this repository is done: workflow, rules, skills
@@ -151,7 +153,7 @@ npm run size
 Every push runs two [GitHub Actions](.github/workflows):
 
 - [`ci.yml`](.github/workflows/ci.yml): formatting, linter, types, build and the size limits
-  from [`.size-limit.json`](.size-limit.json).
+  from [`.size-limit.js`](.size-limit.js).
 - [`audit.yml`](.github/workflows/audit.yml): known vulnerabilities in the packages, also once
   a week. A high or critical one in a package of the site fails the run.
 

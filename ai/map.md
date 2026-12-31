@@ -11,13 +11,13 @@ Where things are. How to write them: `ai/rules/`. Why they are so: `ai/decisions
 | `.claude/skills/`    | Makes the playbooks of `ai/skills/` visible to Claude Code  |
 | `next.config.ts`     | Next.js with Tailwind, next-intl and the security headers   |
 | `eslint.config.mjs`  | ESLint with the presets of Next.js                          |
-| `.size-limit.json`   | How large the build and the pictures may be                 |
+| `.size-limit.js`     | How large the build and the pictures may be                 |
 | `.github/workflows/` | Checks on every push, and the audit of packages             |
 | `.husky/`            | The hook before a commit; it runs `lint-staged`             |
 | `.lintstagedrc.json` | What the hook runs on which files                           |
 | `.prettierrc`        | Formatting                                                  |
 | `.env.sample`        | The required environment variables                          |
-| `public/`            | Photo, CV, logos of firms, pictures, recordings, `llms.txt` |
+| `public/`            | Photos, CV, logos, pictures, recordings, mascot, `llms.txt` |
 
 ## `src`
 
@@ -41,6 +41,7 @@ Where things are. How to write them: `ai/rules/`. Why they are so: `ai/decisions
 | `features/language-switcher`      | Switch between the three languages                 |
 | `features/theme-toggle`           | Dark and light                                     |
 | `features/socials`                | Links to profiles                                  |
+| `features/mascot`                 | The 3D mascot and its picture                      |
 | `features/music`                  | Music made by the browser, shared state, button    |
 | `shared/config`                   | Environment variables, checked with Zod            |
 | `shared/constants`                | Contacts, SEO texts and JSON-LD, cookies           |

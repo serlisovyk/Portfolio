@@ -22,6 +22,7 @@ and stays small: clean, practical, readable by a stranger.
 | Languages    | next-intl: `en` (default), `uk`, `ru`                |
 | Theme        | next-themes: dark (default) and light                |
 | Animation    | CSS and browser APIs, no library                     |
+| 3D           | three, only for the mascot, loaded on demand         |
 | Icons        | React Icons                                          |
 | Environment  | Checked with Zod                                     |
 | Code quality | ESLint, Prettier with the Tailwind plugin            |
