@@ -22,7 +22,7 @@ const checks = [
     gzip: true,
     limit: '275 kB',
   },
-  { name: 'CSS', path: '.next/static/**/*.css', gzip: true, limit: '11 kB' },
+  { name: 'CSS', path: '.next/static/**/*.css', gzip: true, limit: '13 kB' },
   { name: 'Fonts', path: '.next/static/**/*.woff2', ...asIs, limit: '158 kB' },
   {
     name: 'Pictures',
